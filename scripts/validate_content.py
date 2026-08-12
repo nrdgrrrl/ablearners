@@ -162,6 +162,7 @@ def validate(
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     page_records, source_integrity, source_errors = validate_source_integrity(manifest, pages_path)
     pages = {item.get("pdf_page"): item.get("normalized_text", "") for item in page_records}
+    static_root = (ROOT / "static").resolve()
     errors: list[str] = []
     errors.extend(source_errors)
     rejected: list[dict] = []
@@ -189,8 +190,6 @@ def validate(
             item_errors.append("unknown topic")
         if qtype not in QUESTION_TYPES:
             item_errors.append("unknown question type")
-        if qtype == "sign-signal-road-marking":
-            visual_concepts.add(concept_id)
         if qtype == "rule-scenario":
             rule_concepts.add(concept_id)
         if item.get("status") != "verified":
@@ -222,6 +221,7 @@ def validate(
                 item_errors.append("source reference missing page, section, or excerpt")
             if re.sub(r"\s+", " ", excerpt).strip().casefold() not in re.sub(r"\s+", " ", pages.get(page, "")).strip().casefold():
                 item_errors.append(f"excerpt missing from extracted page {page}")
+        has_valid_image = False
         for variant in item.get("variants") or []:
             variant_id = variant.get("variant_id")
             if not variant_id or variant_id in variant_ids:
@@ -254,6 +254,25 @@ def validate(
                     item_errors.append(f"{variant_id}: distractor missing rationale")
             if variant.get("correct_choice_id") not in {choice.get("id") for choice in choices}:
                 item_errors.append(f"{variant_id}: invalid correct_choice_id")
+            image = variant.get("image")
+            if image is not None:
+                if not isinstance(image, str) or not image.strip():
+                    item_errors.append(f"{variant_id}: invalid image path")
+                else:
+                    image_path = (static_root / image).resolve()
+                    if Path(image).is_absolute() or static_root not in image_path.parents:
+                        item_errors.append(f"{variant_id}: invalid image path")
+                    elif not image_path.is_file():
+                        item_errors.append(f"{variant_id}: missing image asset: {image}")
+                    elif not isinstance(variant.get("image_alt"), str) or not variant["image_alt"].strip():
+                        item_errors.append(f"{variant_id}: missing image alt text")
+                    else:
+                        has_valid_image = True
+        if qtype == "sign-signal-road-marking":
+            if not has_valid_image:
+                item_errors.append("visual concept has no valid image asset")
+            else:
+                visual_concepts.add(concept_id)
         if item_errors:
             rejected.append({"concept_id": concept_id, "reasons": sorted(set(item_errors))})
 

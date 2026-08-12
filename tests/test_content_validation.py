@@ -17,6 +17,20 @@ def test_live_content_audit_passes():
     assert report["counts"]["rule_scenario_concepts"] >= 50
 
 
+def test_visual_questions_require_existing_image_assets(tmp_path):
+    bank = json.loads((ROOT / "data/questions.json").read_text(encoding="utf-8"))
+    visual_item = next(item for item in bank if item["question_type"] == "sign-signal-road-marking")
+    visual_item["variants"][0]["image"] = "visuals/missing-image.png"
+    bank_path = tmp_path / "questions.json"
+    bank_path.write_text(json.dumps(bank), encoding="utf-8")
+
+    report = validate(bank_path=bank_path, minimum_concepts=0, minimum_variants=0, write_reports=False)
+
+    assert not report["passed"]
+    rejected = {reason for item in report["rejected_items"] for reason in item["reasons"]}
+    assert "traffic.signals.solid-red.v1: missing image asset: visuals/missing-image.png" in rejected
+
+
 def test_source_manifest_and_extracted_pages_exist():
     assert (ROOT / "sources" / "source_manifest.json").exists()
     assert (ROOT / "sources" / "extracted-pages.jsonl").exists()

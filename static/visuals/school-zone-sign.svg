@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title">
+  <title id="title">School area warning sign</title>
+  <path d="M110 8 208 72v76l-98 64-98-64V72z" fill="#d9ed62" stroke="#313b35" stroke-width="8"/>
+  <path d="M84 104c0-15 11-27 26-27s26 12 26 27v35H84z" fill="#313b35"/>
+  <circle cx="110" cy="57" r="16" fill="#313b35"/>
+  <path d="m81 139-17 26h26l20-26 20 26h26l-17-26" fill="none" stroke="#313b35" stroke-width="10" stroke-linejoin="round"/>
+</svg>

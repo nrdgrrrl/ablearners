@@ -32,6 +32,7 @@
         "variant_id": "licensing.class7.minimum-age.v1",
         "prompt": "A learner asks when they may apply for a Class 7 licence. What is the minimum age?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -91,6 +92,7 @@
         "variant_id": "licensing.class7.parental-consent.v1",
         "prompt": "A 17-year-old is applying for a first Class 7 licence. What additional requirement applies?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -150,6 +152,7 @@
         "variant_id": "licensing.class7.supervisor.v1",
         "prompt": "Who may supervise a Class 7 learner in the front passenger seat?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -178,6 +181,7 @@
         "variant_id": "licensing.class7.supervisor.v2",
         "prompt": "Where must the qualified supervisor sit while the learner drives?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -237,6 +241,7 @@
         "variant_id": "licensing.class7.hold-one-year.v1",
         "prompt": "How long must a learner hold a Class 7 licence before moving to the next GDL stage?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -296,6 +301,7 @@
         "variant_id": "licensing.class7.night-restriction.v1",
         "prompt": "During which time must a Class 7 learner not drive?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -324,6 +330,7 @@
         "variant_id": "licensing.class7.night-restriction.v2",
         "prompt": "A learner plans a 2 a.m. drive home. What should they do?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -383,6 +390,7 @@
         "variant_id": "licensing.class7.passenger-belts.v1",
         "prompt": "A learner's car has five seat belts. What is the maximum number of passengers the learner may carry?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -442,6 +450,7 @@
         "variant_id": "licensing.class7.zero-alcohol.v1",
         "prompt": "What alcohol and drug condition applies to a Class 7 learner while driving?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -501,6 +510,7 @@
         "variant_id": "licensing.class7.demerit-suspension.v1",
         "prompt": "At what demerit-point total does the guide say a GDL driver will be suspended?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -560,6 +570,7 @@
         "variant_id": "licensing.knowledge-test.once-daily.v1",
         "prompt": "How often may a learner take the Alberta knowledge test?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -618,7 +629,8 @@
       {
         "variant_id": "traffic.signals.solid-red.v1",
         "prompt": "Where should a driver stop at a solid red light when a stop line is present?",
-        "image": null,
+        "image": "visuals/solid-red-light.svg",
+        "image_alt": "Traffic signal showing a solid red light.",
         "choices": [
           {
             "id": "a",
@@ -677,7 +689,8 @@
       {
         "variant_id": "traffic.signals.right-on-red.v1",
         "prompt": "When may a driver turn right at a red light?",
-        "image": null,
+        "image": "visuals/solid-red-light.svg",
+        "image_alt": "Traffic signal showing a solid red light.",
         "choices": [
           {
             "id": "a",
@@ -736,7 +749,8 @@
       {
         "variant_id": "traffic.signals.solid-yellow.v1",
         "prompt": "A driver approaches a solid yellow light and can stop safely. What should the driver do?",
-        "image": null,
+        "image": "visuals/solid-yellow-light.svg",
+        "image_alt": "Traffic signal showing a solid yellow light.",
         "choices": [
           {
             "id": "a",
@@ -795,7 +809,8 @@
       {
         "variant_id": "traffic.signals.flashing-yellow.v1",
         "prompt": "What is required at a flashing yellow light?",
-        "image": null,
+        "image": "visuals/guide-crops/flashing-yellow-light.png",
+        "image_alt": "Traffic signal showing a flashing yellow light.",
         "choices": [
           {
             "id": "a",
@@ -854,7 +869,8 @@
       {
         "variant_id": "traffic.signals.flashing-red.v1",
         "prompt": "How should a driver treat a flashing red traffic light?",
-        "image": null,
+        "image": "visuals/guide-crops/flashing-red-light.png",
+        "image_alt": "Traffic signal showing a flashing red light.",
         "choices": [
           {
             "id": "a",
@@ -913,7 +929,8 @@
       {
         "variant_id": "traffic.signals.green-arrow-red.v1",
         "prompt": "A green arrow is lit while the main light is red. Which movement is allowed?",
-        "image": null,
+        "image": "visuals/guide-crops/green-arrow-red-light.png",
+        "image_alt": "Traffic signal showing a green arrow with a red light.",
         "choices": [
           {
             "id": "a",
@@ -972,7 +989,8 @@
       {
         "variant_id": "traffic.signals.flashing-green.v1",
         "prompt": "What may a driver do at a flashing green light?",
-        "image": null,
+        "image": "visuals/guide-crops/flashing-green-light.png",
+        "image_alt": "Traffic signal showing a flashing green light.",
         "choices": [
           {
             "id": "a",
@@ -1031,7 +1049,8 @@
       {
         "variant_id": "traffic.lane.red-x.v1",
         "prompt": "What does a red X over a driving lane mean?",
-        "image": null,
+        "image": "visuals/guide-crops/red-lane-x.png",
+        "image_alt": "Red X lane-control signal.",
         "choices": [
           {
             "id": "a",
@@ -1090,7 +1109,8 @@
       {
         "variant_id": "traffic.lane.green-arrow.v1",
         "prompt": "What does a downward green lane arrow permit?",
-        "image": null,
+        "image": "visuals/guide-crops/green-lane-arrow.png",
+        "image_alt": "Downward green lane-control arrow.",
         "choices": [
           {
             "id": "a",
@@ -1149,7 +1169,8 @@
       {
         "variant_id": "traffic.yellow-flashing-zone.v1",
         "prompt": "When yellow lights on a pedestrian-related sign are flashing, what maximum speed applies?",
-        "image": null,
+        "image": "visuals/guide-crops/pedestrian-yellow-lights.png",
+        "image_alt": "Pedestrian crossing sign with yellow lights.",
         "choices": [
           {
             "id": "a",
@@ -1208,7 +1229,8 @@
       {
         "variant_id": "traffic.sign-shape-warning.v1",
         "prompt": "What message does a yellow diamond-shaped sign generally provide?",
-        "image": null,
+        "image": "visuals/guide-crops/warning-diamond.png",
+        "image_alt": "Yellow diamond warning sign.",
         "choices": [
           {
             "id": "a",
@@ -1267,7 +1289,8 @@
       {
         "variant_id": "traffic.sign-shape-construction.v1",
         "prompt": "What does an orange sign identify?",
-        "image": null,
+        "image": "visuals/guide-crops/construction-diamond.png",
+        "image_alt": "Orange diamond construction sign.",
         "choices": [
           {
             "id": "a",
@@ -1326,7 +1349,8 @@
       {
         "variant_id": "traffic.sign-yield.v1",
         "prompt": "What does a yield sign require?",
-        "image": null,
+        "image": "visuals/guide-crops/yield-sign.png",
+        "image_alt": "Red and white yield sign.",
         "choices": [
           {
             "id": "a",
@@ -1385,7 +1409,8 @@
       {
         "variant_id": "traffic.sign-do-not-enter.v1",
         "prompt": "What action is required at a Do Not Enter sign?",
-        "image": null,
+        "image": "visuals/guide-crops/do-not-enter-sign.png",
+        "image_alt": "Red and white do not enter sign.",
         "choices": [
           {
             "id": "a",
@@ -1444,7 +1469,8 @@
       {
         "variant_id": "traffic.speed-maximum.v1",
         "prompt": "What does a posted speed limit represent?",
-        "image": null,
+        "image": "visuals/guide-crops/speed-limit-signs.png",
+        "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
         "choices": [
           {
             "id": "a",
@@ -1503,7 +1529,8 @@
       {
         "variant_id": "traffic.speed-urban.v1",
         "prompt": "Unless a sign says otherwise, what is the maximum speed on an urban roadway?",
-        "image": null,
+        "image": "visuals/guide-crops/speed-limit-signs.png",
+        "image_alt": "Maximum speed limit signs including 50 kilometres per hour.",
         "choices": [
           {
             "id": "a",
@@ -1562,7 +1589,8 @@
       {
         "variant_id": "traffic.speed-rural-provincial.v1",
         "prompt": "Unless posted otherwise, what is the maximum speed on a provincial highway outside an urban area?",
-        "image": null,
+        "image": "visuals/guide-crops/speed-limit-signs.png",
+        "image_alt": "Maximum speed limit signs including 100 kilometres per hour.",
         "choices": [
           {
             "id": "a",
@@ -1621,7 +1649,8 @@
       {
         "variant_id": "traffic.sign-reserved-lane.v1",
         "prompt": "What does a reserved-lane sign identify?",
-        "image": null,
+        "image": "visuals/guide-crops/reserved-lane-sign.png",
+        "image_alt": "Reserved lane sign with vehicle symbols and hours.",
         "choices": [
           {
             "id": "a",
@@ -1680,7 +1709,8 @@
       {
         "variant_id": "traffic.sign-red-slash.v1",
         "prompt": "What does a red circle and diagonal bar on a sign mean?",
-        "image": null,
+        "image": "visuals/guide-crops/prohibitive-signs.png",
+        "image_alt": "Prohibitive signs with red circles and diagonal bars.",
         "choices": [
           {
             "id": "a",
@@ -1739,7 +1769,8 @@
       {
         "variant_id": "traffic.school-zone-hours.v1",
         "prompt": "When do the standard school-zone times apply?",
-        "image": null,
+        "image": "visuals/school-zone-sign.svg",
+        "image_alt": "Fluorescent school-area warning sign.",
         "choices": [
           {
             "id": "a",
@@ -1798,7 +1829,8 @@
       {
         "variant_id": "traffic.school-zone-passing.v1",
         "prompt": "What passing rule applies in an active school zone?",
-        "image": null,
+        "image": "visuals/school-zone-sign.svg",
+        "image_alt": "Fluorescent school-area warning sign.",
         "choices": [
           {
             "id": "a",
@@ -1857,7 +1889,8 @@
       {
         "variant_id": "traffic.playground-zone-hours.v1",
         "prompt": "What is the standard active period for a playground zone?",
-        "image": null,
+        "image": "visuals/guide-crops/playground-sign.png",
+        "image_alt": "Yellow playground area warning sign.",
         "choices": [
           {
             "id": "a",
@@ -1916,7 +1949,8 @@
       {
         "variant_id": "traffic.warning-sign-purpose.v1",
         "prompt": "What is the purpose of a warning sign?",
-        "image": null,
+        "image": "visuals/guide-crops/warning-diamond.png",
+        "image_alt": "Yellow diamond warning sign.",
         "choices": [
           {
             "id": "a",
@@ -1975,7 +2009,8 @@
       {
         "variant_id": "traffic.sign-slow-vehicle.v1",
         "prompt": "What does a slow-moving-vehicle sign on the back of a vehicle tell you?",
-        "image": null,
+        "image": "visuals/guide-crops/slow-vehicle-sign.png",
+        "image_alt": "Slow-moving vehicle warning sign.",
         "choices": [
           {
             "id": "a",
@@ -2034,7 +2069,8 @@
       {
         "variant_id": "traffic.construction-speed.v1",
         "prompt": "When must a construction-zone speed limit be obeyed?",
-        "image": null,
+        "image": "visuals/guide-crops/construction-diamond.png",
+        "image_alt": "Orange diamond construction sign.",
         "choices": [
           {
             "id": "a",
@@ -2093,7 +2129,8 @@
       {
         "variant_id": "traffic.construction-flagger.v1",
         "prompt": "What should a driver do when directed by a construction flag person?",
-        "image": null,
+        "image": "visuals/guide-crops/flag-person-signs.png",
+        "image_alt": "Orange construction warning signs showing a flag person and road work.",
         "choices": [
           {
             "id": "a",
@@ -2152,7 +2189,8 @@
       {
         "variant_id": "traffic.yellow-opposing.v1",
         "prompt": "What do yellow lane markings separate?",
-        "image": null,
+        "image": "visuals/guide-crops/broken-yellow-lines.png",
+        "image_alt": "Yellow centre-line pavement marking separating opposing directions.",
         "choices": [
           {
             "id": "a",
@@ -2211,7 +2249,8 @@
       {
         "variant_id": "traffic.solid-yellow.v1",
         "prompt": "What does a solid yellow line generally indicate outside the urban exception?",
-        "image": null,
+        "image": "visuals/guide-crops/solid-yellow-lines.png",
+        "image_alt": "Solid yellow centre-line pavement marking.",
         "choices": [
           {
             "id": "a",
@@ -2270,7 +2309,8 @@
       {
         "variant_id": "traffic.broken-yellow.v1",
         "prompt": "What does a broken yellow centre line permit?",
-        "image": null,
+        "image": "visuals/guide-crops/broken-yellow-lines.png",
+        "image_alt": "Broken yellow centre-line pavement marking.",
         "choices": [
           {
             "id": "a",
@@ -2329,7 +2369,8 @@
       {
         "variant_id": "traffic.mixed-yellow-lines.v1",
         "prompt": "A vehicle is beside the broken yellow line in a mixed pair. What does that indicate?",
-        "image": null,
+        "image": "visuals/guide-crops/mixed-yellow-lines.png",
+        "image_alt": "Mixed solid and broken yellow centre-line pavement marking.",
         "choices": [
           {
             "id": "a",
@@ -2388,7 +2429,8 @@
       {
         "variant_id": "traffic.white-same-direction.v1",
         "prompt": "What do white lane markings indicate?",
-        "image": null,
+        "image": "visuals/guide-crops/solid-white-lines.png",
+        "image_alt": "White lane markings separating traffic travelling in the same direction.",
         "choices": [
           {
             "id": "a",
@@ -2447,7 +2489,8 @@
       {
         "variant_id": "traffic.solid-white.v1",
         "prompt": "What does a solid white lane line indicate?",
-        "image": null,
+        "image": "visuals/guide-crops/solid-white-lines.png",
+        "image_alt": "Solid white lane marking.",
         "choices": [
           {
             "id": "a",
@@ -2506,7 +2549,8 @@
       {
         "variant_id": "traffic.broken-white.v1",
         "prompt": "What does a broken white line permit?",
-        "image": null,
+        "image": "visuals/guide-crops/broken-white-lines.png",
+        "image_alt": "Broken white lane marking.",
         "choices": [
           {
             "id": "a",
@@ -2565,7 +2609,8 @@
       {
         "variant_id": "traffic.diamond-reserved.v1",
         "prompt": "What does a diamond marking on the pavement indicate?",
-        "image": null,
+        "image": "visuals/guide-crops/diamond-reserved-lane.png",
+        "image_alt": "Diamond pavement marking for a reserved lane.",
         "choices": [
           {
             "id": "a",
@@ -2624,7 +2669,8 @@
       {
         "variant_id": "traffic.two-way-left-lane.v1",
         "prompt": "Who may use a two-way left-turn lane?",
-        "image": null,
+        "image": "visuals/guide-crops/two-way-left-turn-lane.png",
+        "image_alt": "Two-way left-turn lane pavement marking.",
         "choices": [
           {
             "id": "a",
@@ -2683,7 +2729,8 @@
       {
         "variant_id": "traffic.bicycle-lane.v1",
         "prompt": "When may a motorist enter a bicycle lane?",
-        "image": null,
+        "image": "visuals/guide-crops/bicycle-lane.png",
+        "image_alt": "Bicycle lane pavement markings.",
         "choices": [
           {
             "id": "a",
@@ -2742,7 +2789,8 @@
       {
         "variant_id": "traffic.painted-island.v1",
         "prompt": "What is prohibited on a painted island?",
-        "image": null,
+        "image": "visuals/guide-crops/painted-island.png",
+        "image_alt": "Painted island pavement marking.",
         "choices": [
           {
             "id": "a",
@@ -2801,7 +2849,8 @@
       {
         "variant_id": "traffic.railway-x-marking.v1",
         "prompt": "What does an X marking on a rural highway indicate?",
-        "image": null,
+        "image": "visuals/guide-crops/railway-x-marking.png",
+        "image_alt": "X marking and railway crossing warning.",
         "choices": [
           {
             "id": "a",
@@ -2860,7 +2909,8 @@
       {
         "variant_id": "traffic.crosswalk-lines.v1",
         "prompt": "What do crosswalk lines mark?",
-        "image": null,
+        "image": "visuals/guide-crops/crosswalk-stop-line.png",
+        "image_alt": "Crosswalk and stop-line road markings.",
         "choices": [
           {
             "id": "a",
@@ -2919,7 +2969,8 @@
       {
         "variant_id": "traffic.stop-line.v1",
         "prompt": "What is the purpose of a stop line?",
-        "image": null,
+        "image": "visuals/guide-crops/crosswalk-stop-line.png",
+        "image_alt": "Crosswalk and stop-line road markings.",
         "choices": [
           {
             "id": "a",
@@ -2979,6 +3030,7 @@
         "variant_id": "basics.pre-drive-walkaround.v1",
         "prompt": "What is the purpose of a walk-around check before driving?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3038,6 +3090,7 @@
         "variant_id": "basics.steering-hands.v1",
         "prompt": "What steering-wheel hand position is recommended?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3097,6 +3150,7 @@
         "variant_id": "basics.head-restraint.v1",
         "prompt": "How should an adjustable head restraint be positioned?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3156,6 +3210,7 @@
         "variant_id": "basics.seat-belt-fit.v1",
         "prompt": "How should the lap belt fit?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3215,6 +3270,7 @@
         "variant_id": "basics.mirror-blind-spot.v1",
         "prompt": "Why is a shoulder check needed before changing lanes?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3274,6 +3330,7 @@
         "variant_id": "basics.signalling-required.v1",
         "prompt": "Which manoeuvre requires a signal light?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3302,6 +3359,7 @@
         "variant_id": "basics.signalling-required.v2",
         "prompt": "A driver is changing lanes. What should happen before the move?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3361,6 +3419,7 @@
         "variant_id": "basics.threshold-braking.v1",
         "prompt": "What is threshold braking?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3420,6 +3479,7 @@
         "variant_id": "basics.reversing-speed.v1",
         "prompt": "How fast should a driver reverse?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3479,6 +3539,7 @@
         "variant_id": "basics.reversing-crosswalk.v1",
         "prompt": "Which reverse movement is illegal?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3538,6 +3599,7 @@
         "variant_id": "basics.parallel-curb.v1",
         "prompt": "How close must a parallel-parked vehicle be to the curb?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3597,6 +3659,7 @@
         "variant_id": "basics.hill-uphill-curb.v1",
         "prompt": "Which way should the front wheels point when parked uphill beside a curb?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3656,6 +3719,7 @@
         "variant_id": "basics.hill-downhill.v1",
         "prompt": "Which way should the front wheels point when parked downhill?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3715,6 +3779,7 @@
         "variant_id": "basics.parking-hydrant.v1",
         "prompt": "How far from a fire hydrant must a vehicle park?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3774,6 +3839,7 @@
         "variant_id": "intersections.stop-line.v1",
         "prompt": "Where should a vehicle stop when a stop line is marked?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3833,6 +3899,7 @@
         "variant_id": "intersections.yield-approach.v1",
         "prompt": "What should a driver do when approaching a yield sign?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3892,6 +3959,7 @@
         "variant_id": "intersections.uncontrolled-right.v1",
         "prompt": "At an uncontrolled intersection, which vehicle has priority when vehicles arrive together?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3920,6 +3988,7 @@
         "variant_id": "intersections.uncontrolled-right.v2",
         "prompt": "Two vehicles arrive at an uncontrolled intersection at the same time. Who yields?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -3979,6 +4048,7 @@
         "variant_id": "intersections.keep-clear.v1",
         "prompt": "Traffic is backed up beyond an intersection. What should the driver do?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4038,6 +4108,7 @@
         "variant_id": "intersections.driveway-exit.v1",
         "prompt": "When leaving a driveway, what must the driver do before entering the main street?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4097,6 +4168,7 @@
         "variant_id": "intersections.unmarked-crosswalk.v1",
         "prompt": "Why should a driver avoid passing a stopped vehicle at an intersection?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4156,6 +4228,7 @@
         "variant_id": "intersections.roundabout-counterclockwise.v1",
         "prompt": "Which direction does traffic circulate in a roundabout?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4215,6 +4288,7 @@
         "variant_id": "intersections.roundabout-enter-yield.v1",
         "prompt": "Who has priority when a vehicle enters a roundabout?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4274,6 +4348,7 @@
         "variant_id": "intersections.roundabout-exit-signal.v1",
         "prompt": "When should a driver signal to leave a roundabout at a later exit?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4333,6 +4408,7 @@
         "variant_id": "intersections.turn-lane-distance.v1",
         "prompt": "How far before an intersection should a driver be in the proper turning lane?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4392,6 +4468,7 @@
         "variant_id": "intersections.right-turn-pedestrians.v1",
         "prompt": "What must a driver do before turning right across a crosswalk?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4451,6 +4528,7 @@
         "variant_id": "intersections.left-turn-yield.v1",
         "prompt": "When turning left, which road users must the driver yield to?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4510,6 +4588,7 @@
         "variant_id": "intersections.two-way-left-turn-lane.v1",
         "prompt": "When should a driver enter a two-way left-turn lane?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4569,6 +4648,7 @@
         "variant_id": "intersections.uturn-signal.v1",
         "prompt": "When may a driver make a U-turn at a signal-controlled intersection?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4628,6 +4708,7 @@
         "variant_id": "intersections.uturn-hill.v1",
         "prompt": "Why is a U-turn unsafe near a rural hill crest?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4687,6 +4768,7 @@
         "variant_id": "highways.shoulder-check.v1",
         "prompt": "What check is needed in addition to mirrors before changing lanes?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4746,6 +4828,7 @@
         "variant_id": "highways.slower-right.v1",
         "prompt": "Which lane should slower traffic generally use on a multi-lane highway?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4805,6 +4888,7 @@
         "variant_id": "highways.pass-solid-yellow.v1",
         "prompt": "When is passing prohibited by a centre-line marking?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4864,6 +4948,7 @@
         "variant_id": "highways.pass-speed.v1",
         "prompt": "What speed rule applies while passing?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4923,6 +5008,7 @@
         "variant_id": "highways.emergency-lane.v1",
         "prompt": "What is the emergency stopping lane for?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -4982,6 +5068,7 @@
         "variant_id": "highways.merge-responsibility.v1",
         "prompt": "Who is responsible for creating a safe merge?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5041,6 +5128,7 @@
         "variant_id": "highways.merge-acceleration.v1",
         "prompt": "What speed should a driver target in an acceleration lane?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5100,6 +5188,7 @@
         "variant_id": "highways.missed-exit.v1",
         "prompt": "A driver misses an exit. What is the safe response?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5159,6 +5248,7 @@
         "variant_id": "highways.hill-no-pass.v1",
         "prompt": "Why should a driver avoid passing near the top of a hill?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5218,6 +5308,7 @@
         "variant_id": "emergency.abs-braking.v1",
         "prompt": "How should a driver brake in an emergency with ABS?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5277,6 +5368,7 @@
         "variant_id": "emergency.skid-recovery.v1",
         "prompt": "What is the first response to a skid?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5336,6 +5428,7 @@
         "variant_id": "emergency.power-skid.v1",
         "prompt": "What should a driver do during a power skid?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5395,6 +5488,7 @@
         "variant_id": "emergency.off-road-recovery.v1",
         "prompt": "What should a driver do after the vehicle leaves the paved roadway?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5454,6 +5548,7 @@
         "variant_id": "emergency.breakdown-bridge.v1",
         "prompt": "Where should a driver avoid stopping during a breakdown?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5513,6 +5608,7 @@
         "variant_id": "emergency.flat-tire.v1",
         "prompt": "What should a driver avoid doing immediately after a tire goes flat?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5572,6 +5668,7 @@
         "variant_id": "emergency.night-headlights.v1",
         "prompt": "When must headlights be turned on under the guide's visibility rule?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5631,6 +5728,7 @@
         "variant_id": "emergency.hydroplaning.v1",
         "prompt": "What should a driver do during hydroplaning?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5690,6 +5788,7 @@
         "variant_id": "emergency.emergency-vehicle-yield.v1",
         "prompt": "What should a driver do when a siren-sounding emergency vehicle approaches?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5749,6 +5848,7 @@
         "variant_id": "emergency.stopped-response-speed.v1",
         "prompt": "What speed applies when passing a stopped emergency vehicle with flashing lights?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5808,6 +5908,7 @@
         "variant_id": "responsible.urban-visual-lead.v1",
         "prompt": "How far ahead should a driver scan in an urban area?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5867,6 +5968,7 @@
         "variant_id": "responsible.following-two-seconds.v1",
         "prompt": "What following distance is recommended in normal conditions?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5926,6 +6028,7 @@
         "variant_id": "responsible.large-vehicle-following.v1",
         "prompt": "What following distance is recommended for large vehicles such as motor homes?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -5985,6 +6088,7 @@
         "variant_id": "responsible.cellphone.v1",
         "prompt": "Which practice is prohibited by the guide's distraction advice?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6044,6 +6148,7 @@
         "variant_id": "responsible.child-seat.v1",
         "prompt": "Which child must use a child safety seat under this rule?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6103,6 +6208,7 @@
         "variant_id": "responsible.booster-seat.v1",
         "prompt": "What is the next restraint step for a child over 18 kilograms?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6162,6 +6268,7 @@
         "variant_id": "sharing.ped-flashing-yellow.v1",
         "prompt": "What should a driver do at a yellow flashing pedestrian-activated light?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6221,6 +6328,7 @@
         "variant_id": "sharing.ped-crosswalk.v1",
         "prompt": "What must a driver do when a pedestrian enters a crosswalk?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6280,6 +6388,7 @@
         "variant_id": "sharing.cyclist-helmet.v1",
         "prompt": "Who must wear an approved bicycle helmet under this rule?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6339,6 +6448,7 @@
         "variant_id": "sharing.bicycle-vehicle.v1",
         "prompt": "How is a ridden bicycle treated under the guide?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6398,6 +6508,7 @@
         "variant_id": "sharing.motorcycle-lane.v1",
         "prompt": "How should a driver position around a motorcycle?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6457,6 +6568,7 @@
         "variant_id": "sharing.large-vehicle-mirrors.v1",
         "prompt": "What does it mean if a driver cannot see both side mirrors of a large vehicle ahead?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6516,6 +6628,7 @@
         "variant_id": "sharing.school-bus-undivided.v1",
         "prompt": "On an undivided two-lane highway, who must stop for a school bus with red lights and the stop arm extended?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6575,6 +6688,7 @@
         "variant_id": "sharing.school-bus-distance.v1",
         "prompt": "How far from a stopped school bus should a driver stop?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6634,6 +6748,7 @@
         "variant_id": "sharing.rail-crossing-yield.v1",
         "prompt": "What is the driver's duty at a railway crossing?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6693,6 +6808,7 @@
         "variant_id": "sharing.rail-crossing-stop.v1",
         "prompt": "How far back must the nearest vehicle stop when railway lights and bells activate?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6752,6 +6868,7 @@
         "variant_id": "law.insurance.v1",
         "prompt": "What insurance is required for a motor vehicle?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6811,6 +6928,7 @@
         "variant_id": "law.licence-possession.v1",
         "prompt": "Which document must a driver have in possession while driving?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6870,6 +6988,7 @@
         "variant_id": "law.load-extension.v1",
         "prompt": "What marking is required for a load extending 1.5 metres beyond the rear in daylight?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6929,6 +7048,7 @@
         "variant_id": "law.residential-noise.v1",
         "prompt": "What quiet-hour restriction is listed for residential areas?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -6988,6 +7108,7 @@
         "variant_id": "towing.trailer-registration.v1",
         "prompt": "What must be carried when towing a trailer?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",
@@ -7047,6 +7168,7 @@
         "variant_id": "towing.safety-chains.v1",
         "prompt": "How should safety chains be arranged on a ball-and-socket hitch?",
         "image": null,
+        "image_alt": null,
         "choices": [
           {
             "id": "a",

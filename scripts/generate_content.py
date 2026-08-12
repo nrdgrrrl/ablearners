@@ -56,6 +56,52 @@ OMIT_CONCEPTS = {
 FACTS: dict[str, dict] = {}
 CONCEPTS: list[dict] = []
 
+# These crops are local, deterministic extracts from the official guide pages
+# in sources/rendered-pages. Keeping the mapping explicit makes the visual
+# coverage auditable without introducing an image-management layer.
+VISUALS: dict[str, tuple[str, str]] = {
+    "traffic.signals.solid-red": ("visuals/solid-red-light.svg", "Traffic signal showing a solid red light."),
+    "traffic.signals.right-on-red": ("visuals/solid-red-light.svg", "Traffic signal showing a solid red light."),
+    "traffic.signals.solid-yellow": ("visuals/solid-yellow-light.svg", "Traffic signal showing a solid yellow light."),
+    "traffic.signals.flashing-yellow": ("visuals/guide-crops/flashing-yellow-light.png", "Traffic signal showing a flashing yellow light."),
+    "traffic.signals.flashing-red": ("visuals/guide-crops/flashing-red-light.png", "Traffic signal showing a flashing red light."),
+    "traffic.signals.green-arrow-red": ("visuals/guide-crops/green-arrow-red-light.png", "Traffic signal showing a green arrow with a red light."),
+    "traffic.signals.flashing-green": ("visuals/guide-crops/flashing-green-light.png", "Traffic signal showing a flashing green light."),
+    "traffic.lane.red-x": ("visuals/guide-crops/red-lane-x.png", "Red X lane-control signal."),
+    "traffic.lane.green-arrow": ("visuals/guide-crops/green-lane-arrow.png", "Downward green lane-control arrow."),
+    "traffic.yellow-flashing-zone": ("visuals/guide-crops/pedestrian-yellow-lights.png", "Pedestrian crossing sign with yellow lights."),
+    "traffic.sign-shape-warning": ("visuals/guide-crops/warning-diamond.png", "Yellow diamond warning sign."),
+    "traffic.sign-shape-construction": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction sign."),
+    "traffic.sign-yield": ("visuals/guide-crops/yield-sign.png", "Red and white yield sign."),
+    "traffic.sign-do-not-enter": ("visuals/guide-crops/do-not-enter-sign.png", "Red and white do not enter sign."),
+    "traffic.speed-maximum": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour."),
+    "traffic.speed-urban": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs including 50 kilometres per hour."),
+    "traffic.speed-rural-provincial": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs including 100 kilometres per hour."),
+    "traffic.sign-reserved-lane": ("visuals/guide-crops/reserved-lane-sign.png", "Reserved lane sign with vehicle symbols and hours."),
+    "traffic.sign-red-slash": ("visuals/guide-crops/prohibitive-signs.png", "Prohibitive signs with red circles and diagonal bars."),
+    "traffic.school-zone-hours": ("visuals/school-zone-sign.svg", "Fluorescent school-area warning sign."),
+    "traffic.school-zone-passing": ("visuals/school-zone-sign.svg", "Fluorescent school-area warning sign."),
+    "traffic.playground-zone-hours": ("visuals/guide-crops/playground-sign.png", "Yellow playground area warning sign."),
+    "traffic.warning-sign-purpose": ("visuals/guide-crops/warning-diamond.png", "Yellow diamond warning sign."),
+    "traffic.sign-slow-vehicle": ("visuals/guide-crops/slow-vehicle-sign.png", "Slow-moving vehicle warning sign."),
+    "traffic.construction-speed": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction sign."),
+    "traffic.construction-flagger": ("visuals/guide-crops/flag-person-signs.png", "Orange construction warning signs showing a flag person and road work."),
+    "traffic.yellow-opposing": ("visuals/guide-crops/broken-yellow-lines.png", "Yellow centre-line pavement marking separating opposing directions."),
+    "traffic.solid-yellow": ("visuals/guide-crops/solid-yellow-lines.png", "Solid yellow centre-line pavement marking."),
+    "traffic.broken-yellow": ("visuals/guide-crops/broken-yellow-lines.png", "Broken yellow centre-line pavement marking."),
+    "traffic.mixed-yellow-lines": ("visuals/guide-crops/mixed-yellow-lines.png", "Mixed solid and broken yellow centre-line pavement marking."),
+    "traffic.white-same-direction": ("visuals/guide-crops/solid-white-lines.png", "White lane markings separating traffic travelling in the same direction."),
+    "traffic.solid-white": ("visuals/guide-crops/solid-white-lines.png", "Solid white lane marking."),
+    "traffic.broken-white": ("visuals/guide-crops/broken-white-lines.png", "Broken white lane marking."),
+    "traffic.diamond-reserved": ("visuals/guide-crops/diamond-reserved-lane.png", "Diamond pavement marking for a reserved lane."),
+    "traffic.two-way-left-lane": ("visuals/guide-crops/two-way-left-turn-lane.png", "Two-way left-turn lane pavement marking."),
+    "traffic.bicycle-lane": ("visuals/guide-crops/bicycle-lane.png", "Bicycle lane pavement markings."),
+    "traffic.painted-island": ("visuals/guide-crops/painted-island.png", "Painted island pavement marking."),
+    "traffic.railway-x-marking": ("visuals/guide-crops/railway-x-marking.png", "X marking and railway crossing warning."),
+    "traffic.crosswalk-lines": ("visuals/guide-crops/crosswalk-stop-line.png", "Crosswalk and stop-line road markings."),
+    "traffic.stop-line": ("visuals/guide-crops/crosswalk-stop-line.png", "Crosswalk and stop-line road markings."),
+}
+
 
 def wrong(text: str, reason: str | None = None) -> dict:
     return {"text": text, "why_wrong": reason or "It conflicts with the cited Alberta Driver's Guide rule."}
@@ -103,6 +149,7 @@ def add(
                 "distractors": alt_distractors,
             }
         )
+    visual = VISUALS.get(concept_id)
     CONCEPTS.append(
         {
             "concept_id": concept_id,
@@ -111,6 +158,8 @@ def add(
             "tags": tags,
             "fact_id": fact_id,
             "explanation": statement,
+            "image": visual[0] if visual else None,
+            "image_alt": visual[1] if visual else None,
             "variants": variants,
         }
     )
@@ -292,7 +341,8 @@ def make_question(concept: dict, variant: dict) -> dict:
     return {
         "variant_id": variant["variant_id"],
         "prompt": variant["prompt"],
-        "image": None,
+        "image": concept.get("image"),
+        "image_alt": concept.get("image_alt"),
         "choices": choices,
         "correct_choice_id": "a",
     }

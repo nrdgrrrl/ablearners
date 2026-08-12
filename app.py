@@ -397,7 +397,11 @@ def exam():
         item, variant = variant_index()[(current["concept_id"], current["variant_id"])]
         choices = {choice["id"]: choice for choice in variant["choices"]}
         ordered_choices = [choices[choice_id] for choice_id in json.loads(current["displayed_choice_order"])]
-        safe_variant = {"prompt": variant["prompt"], "image": variant.get("image")}
+        safe_variant = {
+            "prompt": variant["prompt"],
+            "image": variant.get("image"),
+            "image_alt": variant.get("image_alt"),
+        }
         return render_template("exam.html", session=session, item=item, variant=safe_variant, choices=ordered_choices, items=items, current=current, position=position)
     finally:
         db_conn.close()
