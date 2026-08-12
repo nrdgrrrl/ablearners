@@ -8,7 +8,7 @@
 
 - Facts: 118
 - Verified concepts: 118
-- Verified variants: 122
+- Verified variants: 158
 - Sign/signal/road-marking concepts: 40
 - Rule/scenario concepts: 78
 - Independent review passes: 118
