@@ -7,7 +7,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-from scheduler import ProgressState, ensure_utc
+from scheduler import INTERVALS, ProgressState, ensure_utc
 
 ROOT = Path(__file__).resolve().parent
 CONTENT_PATH = ROOT / "data" / "questions.json"
@@ -317,7 +317,7 @@ def validate_import(payload: object) -> dict:
         if concept_id in progress_ids:
             raise _import_error("concept_progress", index, f"duplicate concept_id {concept_id!r}")
         progress_ids.add(concept_id)
-        _import_int("concept_progress", index, row, "stage", minimum=0)
+        _import_int("concept_progress", index, row, "stage", minimum=0, maximum=len(INTERVALS))
         _import_timestamp("concept_progress", index, row, "due_at", nullable=True)
         for field in ("lapses", "correct_streak", "times_seen", "times_correct_first_try", "minimum_attempt_index"):
             _import_int("concept_progress", index, row, field, minimum=0)
@@ -455,7 +455,7 @@ def import_payload(db: sqlite3.Connection, payload: object) -> None:
             failed_sequence = normalized["minimum_attempt_index"] - 5
             normalized["minimum_attempt_index"] = normalized_attempt_sequence[failed_sequence] + 5
         normalized_progress.append(normalized)
-    db.execute("BEGIN")
+    db.execute("BEGIN IMMEDIATE")
     try:
         for table in ("settings", "study_items", "exam_items", "attempts", "sessions", "concept_progress"):
             db.execute(f"DELETE FROM {table}")
@@ -482,7 +482,7 @@ def import_payload(db: sqlite3.Connection, payload: object) -> None:
 
 
 def reset_progress(db: sqlite3.Connection) -> None:
-    db.execute("BEGIN")
+    db.execute("BEGIN IMMEDIATE")
     try:
         for table in ("study_items", "exam_items", "attempts", "sessions", "concept_progress"):
             db.execute(f"DELETE FROM {table}")

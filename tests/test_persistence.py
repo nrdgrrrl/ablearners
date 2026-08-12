@@ -132,6 +132,31 @@ def test_invalid_reference_and_choice_data_is_rejected_before_any_write(tmp_path
     db.close()
 
 
+def test_import_rejects_progress_stage_outside_scheduler_intervals(tmp_path):
+    path = tmp_path / "progress.sqlite3"
+    init_db(path)
+    db = connect(path)
+    payload = export_payload(db)
+    payload["tables"]["concept_progress"] = [
+        {
+            "concept_id": "licensing.class7.minimum-age",
+            "stage": 999,
+            "due_at": None,
+            "lapses": 0,
+            "correct_streak": 0,
+            "times_seen": 0,
+            "times_correct_first_try": 0,
+            "last_seen_at": None,
+            "last_variant_id": None,
+            "minimum_attempt_index": 0,
+        }
+    ]
+    with pytest.raises(ValueError, match="stage must be at most"):
+        import_payload(db, payload)
+    assert db.execute("SELECT COUNT(*) AS n FROM concept_progress").fetchone()["n"] == 0
+    db.close()
+
+
 def test_import_replaces_settings_and_normalizes_sparse_attempt_ordinals(tmp_path):
     source = tmp_path / "source.sqlite3"
     restored = tmp_path / "restored.sqlite3"
