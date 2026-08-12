@@ -238,23 +238,10 @@ def apply_attempt(db_conn, session_id: int, mode: str, item: dict, variant: dict
 
 
 def exam_selection(rng: random.Random) -> list[dict]:
-    by_topic: dict[str, list[dict]] = defaultdict(list)
-    for item in load_questions():
-        by_topic[item["topic"]].append(item)
-    for values in by_topic.values():
-        rng.shuffle(values)
-    topics = sorted(by_topic)
-    selected: list[dict] = []
-    while len(selected) < 30:
-        progressed = False
-        for topic in topics:
-            if by_topic[topic] and len(selected) < 30:
-                selected.append(by_topic[topic].pop())
-                progressed = True
-        if not progressed:
-            raise ValueError("question bank has fewer than 30 concepts")
-    rng.shuffle(selected)
-    return selected
+    questions = load_questions()
+    if len(questions) < 30:
+        raise ValueError("question bank has fewer than 30 concepts")
+    return rng.sample(questions, 30)
 
 
 @app.get("/")

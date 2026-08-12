@@ -23,7 +23,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -63,6 +63,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.minimum-age.v2",
+        "prompt": "A person is checking the earliest age for a Class 7 learner's licence. Which age meets the guide's minimum?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "14 years or older",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "13 years or older",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "15 years or older",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "16 years or older",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -90,7 +119,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -130,6 +159,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.parental-consent.v2",
+        "prompt": "A 17-year-old otherwise meets the licensing requirements. What must be obtained before applying for a Class 7 licence?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Parental consent",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Consent from a vehicle owner",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "A commercial endorsement",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "A motorcycle licence",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -157,7 +215,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -253,7 +311,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -293,6 +351,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.hold-one-year.v2",
+        "prompt": "A learner is planning to move beyond Class 7. What minimum holding period applies?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "At least one year",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "At least three months",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "At least six months",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "At least two years",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -320,7 +407,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -416,7 +503,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -456,6 +543,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.passenger-belts.v2",
+        "prompt": "A Class 7 learner wants to add another passenger, but every seat belt is already assigned. What does the rule allow?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "No additional passenger beyond the available seat belts",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "One extra passenger without a belt",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "As many passengers as fit",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Only a supervisor may ride",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -483,7 +599,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -523,6 +639,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.zero-alcohol.v2",
+        "prompt": "A Class 7 learner is about to drive with a supervising adult. Which statement is still required?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The learner's alcohol and drug levels must both be zero",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Only the alcohol level must be zero",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "A level below the criminal limit is sufficient",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "A supervisor permits a non-zero level",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -550,7 +695,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -590,6 +735,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "licensing.class7.demerit-suspension.v2",
+        "prompt": "A GDL driver's record reaches eight demerit points. What does the guide say happens at that threshold?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The driver is suspended",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The driver receives only a warning",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Suspension begins at twelve points",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "The points are ignored for GDL drivers",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -617,7 +791,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -684,7 +858,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -751,7 +925,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -791,6 +965,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.signals.right-on-red.v2",
+        "prompt": "The light is red and a driver wants to turn right. Which set of conditions must be met first?",
+        "image": "visuals/solid-red-light.svg",
+        "image_alt": "Traffic signal showing a solid red light.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Stop completely, confirm no prohibition, and turn only when safe",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Slow down, signal, and turn if the lane is empty",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Wait only for a green arrow",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Turn whenever the driver signals",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -818,7 +1021,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -885,7 +1088,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -952,7 +1155,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -992,6 +1195,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.signals.flashing-red.v2",
+        "prompt": "At a flashing red signal, what sequence should a driver follow before moving?",
+        "image": "visuals/guide-crops/flashing-red-light.png",
+        "image_alt": "Traffic signal showing a flashing red light.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Stop, yield, and proceed only when safe",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Slow down and continue without stopping",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Treat it like a flashing yellow",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Wait for a green arrow without yielding",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -1019,7 +1251,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1086,7 +1318,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1153,7 +1385,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1220,7 +1452,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1287,7 +1519,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1327,6 +1559,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.yellow-flashing-zone.v2",
+        "prompt": "A yellow pedestrian-zone light is flashing while a person is near the crossing. What is the driver's duty?",
+        "image": "visuals/guide-crops/pedestrian-yellow-lights.png",
+        "image_alt": "Pedestrian crossing sign with yellow lights.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Reduce to 30 km/h or less and yield or stop for pedestrians",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Continue at the posted speed and sound the horn",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Reduce to 20 km/h but ignore pedestrians",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Stop only if another vehicle stops",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -1354,7 +1615,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1421,7 +1682,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1488,7 +1749,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1528,6 +1789,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.sign-yield.v2",
+        "prompt": "A driver approaching a yield sign sees pedestrians waiting to cross and traffic moving across the intersection. What must the driver do?",
+        "image": "visuals/guide-crops/yield-sign.png",
+        "image_alt": "Red and white yield sign.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Yield to that traffic and to the pedestrians",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Yield only to vehicles behind",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Stop for a fixed five seconds",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Enter first if the driver signals",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -1555,7 +1845,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1595,6 +1885,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.sign-do-not-enter.v2",
+        "prompt": "A driver reaches an entrance marked Do Not Enter. Which choice follows the sign?",
+        "image": "visuals/guide-crops/do-not-enter-sign.png",
+        "image_alt": "Red and white do not enter sign.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Use neither that roadway nor that entrance",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Enter after stopping",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Enter in the left lane",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Enter after sounding the horn",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -1622,7 +1941,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1689,7 +2008,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1715,6 +2034,35 @@
           {
             "id": "b",
             "text": "30 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "60 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "80 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.speed-urban.v2",
+        "prompt": "A driver is on an urban roadway with no posted speed sign. What maximum should be used?",
+        "image": "visuals/guide-crops/speed-limit-signs.png",
+        "image_alt": "Maximum speed limit signs including 50 kilometres per hour.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "50 km/h",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "40 km/h",
             "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
           },
           {
@@ -1756,7 +2104,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1796,6 +2144,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.speed-rural-provincial.v2",
+        "prompt": "On a provincial highway outside an urban area, no different speed is posted. What is the maximum?",
+        "image": "visuals/guide-crops/speed-limit-signs.png",
+        "image_alt": "Maximum speed limit signs including 100 kilometres per hour.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "100 km/h",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "80 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "90 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "110 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -1823,7 +2200,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1890,7 +2267,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1957,7 +2334,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2024,7 +2401,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2091,7 +2468,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2158,7 +2535,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2225,7 +2602,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2292,7 +2669,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2359,7 +2736,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2426,7 +2803,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2493,7 +2870,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2533,6 +2910,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.solid-yellow.v2",
+        "prompt": "On a two-way road outside the stated urban exception, the centre line is double solid yellow. What may the driver do?",
+        "image": "visuals/guide-crops/solid-yellow-lines.png",
+        "image_alt": "Solid yellow centre-line pavement marking.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Do not pass across the line",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Pass after signalling",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Pass only at night",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Pass if the other vehicle is slow",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -2560,7 +2966,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2600,6 +3006,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.broken-yellow.v2",
+        "prompt": "A clear view and a broken yellow centre line are present. When is a pass allowed?",
+        "image": "visuals/guide-crops/broken-yellow-lines.png",
+        "image_alt": "Broken yellow centre-line pavement marking.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "When the lane is clear and the pass can be completed safely",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Whenever the driver signals",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Without checking the opposing lane",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Only after stopping first",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -2627,7 +3062,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2667,6 +3102,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.mixed-yellow-lines.v2",
+        "prompt": "A driver has the broken line on their side of a solid-and-broken yellow pair. What does the marking permit?",
+        "image": "visuals/guide-crops/mixed-yellow-lines.png",
+        "image_alt": "Mixed solid and broken yellow centre-line pavement marking.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Passing when the pass is safe",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "No passing from either side",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Passing in both directions at once",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Using the centre as a travel lane",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -2694,7 +3158,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2761,7 +3225,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2801,6 +3265,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.solid-white.v2",
+        "prompt": "Two lanes in the same direction are separated by a solid white line. What should a driver do before the line ends?",
+        "image": "visuals/guide-crops/solid-white-lines.png",
+        "image_alt": "Solid white lane marking.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "Remain in the current lane",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Change lanes after signalling",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Treat the line as an opposing-traffic divider",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Cross it to pass",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -2828,7 +3321,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2895,7 +3388,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2962,7 +3455,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3002,6 +3495,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.two-way-left-lane.v2",
+        "prompt": "A centre lane is marked as a two-way left-turn lane. Which movement belongs there?",
+        "image": "visuals/guide-crops/two-way-left-turn-lane.png",
+        "image_alt": "Two-way left-turn lane pavement marking.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "A left turn from either direction",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Passing a slower vehicle",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Continuing straight through",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Parking until traffic clears",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -3029,7 +3551,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3069,6 +3591,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "traffic.bicycle-lane.v2",
+        "prompt": "A motorist must cross a bicycle lane to reach a parking area. When may the motorist use that lane?",
+        "image": "visuals/guide-crops/bicycle-lane.png",
+        "image_alt": "Bicycle lane pavement markings.",
+        "choices": [
+          {
+            "id": "a",
+            "text": "When entering or leaving the parking area",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Whenever no bicycle is visible",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "To pass a queue of cars",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "To wait with hazard lights on",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -3096,7 +3647,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3163,7 +3714,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3230,7 +3781,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3297,7 +3848,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3364,7 +3915,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3431,7 +3982,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3498,7 +4049,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3565,7 +4116,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3632,7 +4183,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3699,7 +4250,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3795,7 +4346,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3862,7 +4413,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3929,7 +4480,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3996,7 +4547,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4036,6 +4587,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "basics.parallel-curb.v2",
+        "prompt": "After parallel parking, a vehicle's wheels are measured 55 centimetres from the curb. What correction is required?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Move the vehicle to within 50 centimetres of the curb",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Leave it because any distance is allowed",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Move it at least one metre away",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Turn on hazard lights instead",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4063,7 +4643,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4103,6 +4683,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "basics.hill-uphill-curb.v2",
+        "prompt": "A vehicle is parked facing uphill beside a curb. Where should the front wheels be turned?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Left, toward the centre of the road",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Right, toward the curb",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Straight ahead",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Toward the nearest driveway",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4130,7 +4739,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4197,7 +4806,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4237,6 +4846,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "basics.parking-hydrant.v2",
+        "prompt": "An open parking space is three metres from a fire hydrant. What should the driver conclude?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "It is too close; parking requires at least five metres",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "It is permitted if hazard lights are on",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "It is permitted when the street is quiet",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Only one metre is required",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4264,7 +4902,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4304,6 +4942,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.stop-line.v2",
+        "prompt": "At a stop sign, the marked line comes before the crosswalk. Where must the complete stop occur?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Before the marked stop line",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "On the crosswalk",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "After the line in the intersection",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Anywhere before the next signal",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4331,7 +4998,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4371,6 +5038,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.yield-approach.v2",
+        "prompt": "A yield sign is ahead and the gap in traffic is closing. What should the driver do?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Reduce speed and be ready to stop",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Accelerate to enter before traffic",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Stop only after another driver honks",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Ignore the sign if signalling",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4398,7 +5094,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4494,7 +5190,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4534,6 +5230,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.keep-clear.v2",
+        "prompt": "A green light is showing, but traffic leaves no room on the far side of the intersection. What is the safe choice?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Wait until the vehicle can clear the intersection",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Enter and stop in the crosswalk",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Use the opposing lane to get through",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Stop in the centre of the intersection",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4561,7 +5286,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4601,6 +5326,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.driveway-exit.v2",
+        "prompt": "A driver is leaving an alley for a public street. Which action is required?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Stop before the sidewalk and street, and yield to pedestrians",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Roll through if no car is visible",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Sound the horn instead of stopping",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Enter the opposite lane first",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4628,7 +5382,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4695,7 +5449,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4762,7 +5516,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4802,6 +5556,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.roundabout-enter-yield.v2",
+        "prompt": "A vehicle is waiting to enter a roundabout while another vehicle is circulating. Which vehicle must yield?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The vehicle entering the roundabout",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The vehicle already circulating",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Whichever vehicle is larger",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Neither vehicle",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4829,7 +5612,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4896,7 +5679,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4936,6 +5719,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.turn-lane-distance.v2",
+        "prompt": "A driver intends to turn at the next intersection. Where should the vehicle be positioned before reaching it?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "In the proper turning lane at least 15 metres before the intersection",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "In any lane until the intersection",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Only after entering the intersection",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Exactly 50 metres before it",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -4963,7 +5775,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5003,6 +5815,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.right-turn-pedestrians.v2",
+        "prompt": "A pedestrian is still crossing the crosswalk as a driver prepares to turn right. What must happen?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The driver yields and waits until the pedestrian is safely out",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The driver enters the crosswalk and waits",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "The driver turns after sounding the horn",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "The driver turns without checking",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5030,7 +5871,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5070,6 +5911,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "intersections.left-turn-yield.v2",
+        "prompt": "A driver has a green signal but wants to turn left while oncoming traffic and a pedestrian cross to the left. Who has priority?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The oncoming traffic and the pedestrian",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The turning driver because the light is green",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Only vehicles behind the driver",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "No one once the signal is activated",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5097,7 +5967,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5164,7 +6034,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5231,7 +6101,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5298,7 +6168,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5365,7 +6235,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5432,7 +6302,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5499,7 +6369,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5539,6 +6409,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "highways.pass-speed.v2",
+        "prompt": "A driver is overtaking a slower vehicle in a passing zone. Which speed remains legal?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "No faster than the posted speed limit",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The posted limit plus 10 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Any speed for a short pass",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "The speed needed to clear the vehicle",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5566,7 +6465,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5633,7 +6532,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5673,6 +6572,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "highways.merge-responsibility.v2",
+        "prompt": "During a highway merge, the entering driver and the drivers already on the highway must coordinate. Why?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Neither side automatically has the right-of-way",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The entering vehicle has priority",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Highway traffic has priority",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "The fastest vehicle decides",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5700,7 +6628,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5740,6 +6668,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "highways.merge-acceleration.v2",
+        "prompt": "A driver is using an acceleration lane to join faster traffic. What should the driver generally do?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Accelerate to the speed of traffic on the main road",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Remain at walking speed",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Match only traffic behind",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Use the shoulder instead of accelerating",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5767,7 +6724,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5807,6 +6764,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "highways.missed-exit.v2",
+        "prompt": "A driver realizes too late that the highway exit has been missed. What should happen next?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "Continue to the next exit",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "Stop on the shoulder and reverse",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Back up in the exit lane",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "Turn around on the highway",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5834,7 +6820,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5874,6 +6860,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "highways.hill-no-pass.v2",
+        "prompt": "On a two-lane highway, the crest ahead blocks the driver's view. Why is passing unsafe?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "The driver cannot see what is ahead",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "The highway becomes one-way",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "Passing is required at a crest",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "A vehicle must stop at every crest",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -5901,7 +6916,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5968,7 +6983,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6035,7 +7050,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6102,7 +7117,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6169,7 +7184,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6236,7 +7251,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6303,7 +7318,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6370,7 +7385,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6437,7 +7452,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6504,7 +7519,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6544,6 +7559,35 @@
           }
         ],
         "correct_choice_id": "a"
+      },
+      {
+        "variant_id": "emergency.stopped-response-speed.v2",
+        "prompt": "A tow truck with flashing lights is stopped on a road posted at 80 km/h. At what maximum speed should it be passed?",
+        "image": null,
+        "image_alt": null,
+        "choices": [
+          {
+            "id": "a",
+            "text": "60 km/h",
+            "why_wrong": null
+          },
+          {
+            "id": "b",
+            "text": "80 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "c",
+            "text": "90 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          },
+          {
+            "id": "d",
+            "text": "100 km/h",
+            "why_wrong": "It conflicts with the cited Alberta Driver's Guide rule."
+          }
+        ],
+        "correct_choice_id": "a"
       }
     ]
   },
@@ -6571,7 +7615,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6638,7 +7682,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6705,7 +7749,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6772,7 +7816,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6839,7 +7883,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6906,7 +7950,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6973,7 +8017,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7040,7 +8084,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7107,7 +8151,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7174,7 +8218,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7241,7 +8285,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7308,7 +8352,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7375,7 +8419,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7442,7 +8486,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7509,7 +8553,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7576,7 +8620,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7643,7 +8687,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7710,7 +8754,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7777,7 +8821,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7844,7 +8888,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7911,7 +8955,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7978,7 +9022,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:04:18.355074+00:00",
+      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",

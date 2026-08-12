@@ -36,8 +36,8 @@
   "counts": {
     "facts": 118,
     "concepts": 118,
-    "variants": 122,
-    "choices": 488,
+    "variants": 158,
+    "choices": 632,
     "visual_concepts": 40,
     "rule_scenario_concepts": 78,
     "verification_passes": 118,
