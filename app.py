@@ -5,12 +5,16 @@ from __future__ import annotations
 import json
 import random
 import secrets
+import sqlite3
+from contextlib import contextmanager
 from collections import defaultdict
 from datetime import datetime, timezone
+from hmac import compare_digest
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from flask import Flask, abort, flash, jsonify, redirect, render_template, request, send_file, url_for
+from flask import Flask, abort, flash, jsonify, redirect, render_template, request, send_file, session, url_for
+from werkzeug.exceptions import RequestEntityTooLarge
 
 from scheduler import ProgressState, is_eligible, record_answer
 from storage import (
@@ -37,8 +41,55 @@ LOCAL_ZONE = ZoneInfo("America/Edmonton")
 app = Flask(__name__)
 app.secret_key = secrets.token_hex(16)
 app.config["DATABASE"] = str(Path(__import__("os").environ.get("ABLEARNERS_DATABASE", DEFAULT_DB)))
+app.config["MAX_CONTENT_LENGTH"] = 1 * 1024 * 1024
 app.config["SESSION_COOKIE_HTTPONLY"] = True
 app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+
+
+def csrf_token() -> str:
+    token = session.get("_csrf_token")
+    if token is None:
+        token = secrets.token_urlsafe(32)
+        session["_csrf_token"] = token
+    return token
+
+
+def validate_csrf() -> None:
+    expected = session.get("_csrf_token")
+    supplied = request.form.get("csrf_token", "")
+    if not expected or not supplied or not compare_digest(supplied, expected):
+        abort(400, description="Invalid or missing CSRF token.")
+
+
+@app.before_request
+def protect_state_changing_requests():
+    if request.method == "POST":
+        validate_csrf()
+
+
+@app.context_processor
+def inject_security():
+    return {"csrf_token": csrf_token}
+
+
+@contextmanager
+def serialized_write(db_conn):
+    db_conn.execute("BEGIN IMMEDIATE")
+    try:
+        yield
+    except BaseException:
+        if db_conn.in_transaction:
+            db_conn.execute("ROLLBACK")
+        raise
+    else:
+        db_conn.execute("COMMIT")
+
+
+def required_form_session_id() -> int:
+    session_id = request.form.get("session_id", type=int)
+    if session_id is None or session_id <= 0:
+        abort(400, description="A valid session_id is required.")
+    return session_id
 
 
 def db():
@@ -72,7 +123,7 @@ def choice_order(variant: dict, rng: random.Random) -> list[str]:
 
 
 def session_row(db_conn, session_id: int | None, mode: str | None = None):
-    if session_id:
+    if session_id is not None:
         row = db_conn.execute("SELECT * FROM sessions WHERE id=?", (session_id,)).fetchone()
     else:
         sql = "SELECT * FROM sessions WHERE ended_at IS NULL AND submitted=0"
@@ -163,16 +214,23 @@ def next_study_item(db_conn, session_id: int, rng: random.Random) -> bool:
     return True
 
 
-def apply_attempt(db_conn, session_id: int, mode: str, item: dict, variant: dict, selected_choice: str, displayed_order: list[str], shown_at: str, now: datetime, first_try: bool = True) -> bool:
+def response_time_ms(shown_at: str | None, now: datetime) -> int | None:
+    displayed_at = parse_iso(shown_at)
+    if displayed_at is None:
+        return None
+    return max(0, int((now - displayed_at).total_seconds() * 1000))
+
+
+def apply_attempt(db_conn, session_id: int, mode: str, item: dict, variant: dict, selected_choice: str, displayed_order: list[str], shown_at: str, now: datetime, first_try: bool = True, response_started_at: str | None = None) -> bool:
     correct = selected_choice == variant["correct_choice_id"]
-    next_sequence = db_conn.execute("SELECT COALESCE(MAX(attempt_sequence), 0) + 1 AS n FROM attempts").fetchone()["n"]
+    next_sequence = db_conn.execute("SELECT COUNT(*) + 1 AS n FROM attempts").fetchone()["n"]
     progress_row = db_conn.execute("SELECT * FROM concept_progress WHERE concept_id=?", (item["concept_id"],)).fetchone()
     state = progress_from_row(progress_row)
     state.last_variant_id = variant["variant_id"]
     test_at = current_test_at(db_conn)
     record_answer(state, correct, now, next_sequence, first_try=first_try, test_at=test_at)
     upsert_progress(db_conn, item["concept_id"], state)
-    response_ms = max(0, int((now - parse_iso(shown_at)).total_seconds() * 1000)) if shown_at else None
+    response_ms = response_time_ms(response_started_at, now)
     db_conn.execute(
         "INSERT INTO attempts(attempt_sequence, session_id, concept_id, variant_id, mode, shown_at, answered_at, selected_choice_id, correct, displayed_choice_order, response_ms) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         (next_sequence, session_id, item["concept_id"], variant["variant_id"], mode, shown_at, iso(now), selected_choice, int(correct), json.dumps(displayed_order), response_ms),
@@ -242,22 +300,20 @@ def dashboard():
 def study_start():
     db_conn = db()
     try:
-        if db_conn.execute("SELECT id FROM sessions WHERE mode='study' AND ended_at IS NULL LIMIT 1").fetchone():
-            return redirect(url_for("study"))
-        target = max(5, min(50, int(settings(db_conn).get("session_length", "20"))))
-        now = now_utc()
-        db_conn.execute("BEGIN")
-        cursor = db_conn.execute("INSERT INTO sessions(mode, started_at, target) VALUES ('study', ?, ?)", (iso(now), target))
-        session_id = cursor.lastrowid
-        rng = random.Random(session_id * 7919)
-        concept_id = concept_priority(db_conn, now, set(), [], None)
-        if concept_id is None:
-            db_conn.execute("ROLLBACK")
-            flash("There are no study items available yet.", "error")
-            return redirect(url_for("dashboard"))
-        insert_study_item(db_conn, session_id, 0, concept_id, False, rng)
-        db_conn.execute("COMMIT")
-        return redirect(url_for("study", session_id=session_id))
+        with serialized_write(db_conn):
+            if db_conn.execute("SELECT id FROM sessions WHERE mode='study' AND ended_at IS NULL LIMIT 1").fetchone():
+                return redirect(url_for("study"))
+            target = max(5, min(50, int(settings(db_conn).get("session_length", "20"))))
+            now = now_utc()
+            cursor = db_conn.execute("INSERT INTO sessions(mode, started_at, target) VALUES ('study', ?, ?)", (iso(now), target))
+            session_id = cursor.lastrowid
+            rng = random.Random(session_id * 7919)
+            concept_id = concept_priority(db_conn, now, set(), [], None)
+            if concept_id is None:
+                flash("There are no study items available yet.", "error")
+                return redirect(url_for("dashboard"))
+            insert_study_item(db_conn, session_id, 0, concept_id, False, rng)
+            return redirect(url_for("study", session_id=session_id))
     finally:
         db_conn.close()
 
@@ -286,26 +342,23 @@ def study():
 def study_answer():
     db_conn = db()
     try:
-        session_id = request.form.get("session_id", type=int)
+        session_id = required_form_session_id()
         position = request.form.get("position", type=int)
         selected = request.form.get("choice_id", "")
-        session = session_row(db_conn, session_id, "study")
-        db_conn.execute("BEGIN")
-        row = db_conn.execute("SELECT * FROM study_items WHERE session_id=? AND position=?", (session["id"], position)).fetchone()
-        if row is None:
-            db_conn.execute("ROLLBACK")
-            abort(404)
-        if not row["answered"]:
-            item, variant = variant_index()[(row["concept_id"], row["variant_id"])]
-            valid_ids = {choice["id"] for choice in variant["choices"]}
-            if selected not in valid_ids:
-                db_conn.execute("ROLLBACK")
-                abort(400)
-            now = now_utc()
-            correct = apply_attempt(db_conn, session["id"], "study", item, variant, selected, json.loads(row["displayed_choice_order"]), row["shown_at"], now)
-            db_conn.execute("UPDATE study_items SET selected_choice_id=?, answered=1, correct=?, answered_at=?, response_ms=? WHERE session_id=? AND position=?", (selected, int(correct), iso(now), max(0, int((now - parse_iso(row["shown_at"])).total_seconds() * 1000)), session["id"], position))
-        db_conn.execute("COMMIT")
-        return redirect(url_for("study", session_id=session["id"]))
+        with serialized_write(db_conn):
+            session = session_row(db_conn, session_id, "study")
+            row = db_conn.execute("SELECT * FROM study_items WHERE session_id=? AND position=?", (session["id"], position)).fetchone()
+            if row is None:
+                abort(404)
+            if not row["answered"]:
+                item, variant = variant_index()[(row["concept_id"], row["variant_id"])]
+                valid_ids = {choice["id"] for choice in variant["choices"]}
+                if selected not in valid_ids:
+                    abort(400)
+                now = now_utc()
+                correct = apply_attempt(db_conn, session["id"], "study", item, variant, selected, json.loads(row["displayed_choice_order"]), row["shown_at"], now, response_started_at=row["shown_at"])
+                db_conn.execute("UPDATE study_items SET selected_choice_id=?, answered=1, correct=?, answered_at=?, response_ms=? WHERE session_id=? AND position=?", (selected, int(correct), iso(now), response_time_ms(row["shown_at"], now), session["id"], position))
+            return redirect(url_for("study", session_id=session["id"]))
     finally:
         db_conn.close()
 
@@ -314,15 +367,14 @@ def study_answer():
 def study_next():
     db_conn = db()
     try:
-        session_id = request.form.get("session_id", type=int)
-        session = session_row(db_conn, session_id, "study")
-        latest = db_conn.execute("SELECT * FROM study_items WHERE session_id=? ORDER BY position DESC LIMIT 1", (session["id"],)).fetchone()
-        if latest is None or not latest["answered"]:
+        session_id = required_form_session_id()
+        with serialized_write(db_conn):
+            session = session_row(db_conn, session_id, "study")
+            latest = db_conn.execute("SELECT * FROM study_items WHERE session_id=? ORDER BY position DESC LIMIT 1", (session["id"],)).fetchone()
+            if latest is None or not latest["answered"]:
+                return redirect(url_for("study", session_id=session["id"]))
+            next_study_item(db_conn, session["id"], random.Random(session["id"] * 7919 + latest["position"] + 1))
             return redirect(url_for("study", session_id=session["id"]))
-        db_conn.execute("BEGIN")
-        next_study_item(db_conn, session["id"], random.Random(session["id"] * 7919 + latest["position"] + 1))
-        db_conn.execute("COMMIT")
-        return redirect(url_for("study", session_id=session["id"]))
     finally:
         db_conn.close()
 
@@ -356,20 +408,18 @@ def exam():
 def exam_start():
     db_conn = db()
     try:
-        active = db_conn.execute("SELECT id FROM sessions WHERE mode='exam' AND submitted=0 AND ended_at IS NULL LIMIT 1").fetchone()
-        if active:
-            return redirect(url_for("exam", session_id=active["id"]))
-        rng = random.Random(secrets.randbits(64))
-        selected = exam_selection(rng)
-        db_conn.execute("BEGIN")
-        session_id = db_conn.execute("INSERT INTO sessions(mode, started_at, total, target) VALUES ('exam', ?, 30, 30)", (iso(now_utc()),)).lastrowid
-        for position, item in enumerate(selected):
-            variant = choose_variant(item, None, rng)
-            db_conn.execute("INSERT INTO exam_items(session_id, position, concept_id, variant_id, displayed_choice_order) VALUES (?, ?, ?, ?, ?)", (session_id, position, item["concept_id"], variant["variant_id"], json.dumps(choice_order(variant, rng))))
-        db_conn.execute("COMMIT")
-        return redirect(url_for("exam", session_id=session_id))
+        with serialized_write(db_conn):
+            active = db_conn.execute("SELECT id FROM sessions WHERE mode='exam' AND submitted=0 AND ended_at IS NULL LIMIT 1").fetchone()
+            if active:
+                return redirect(url_for("exam", session_id=active["id"]))
+            rng = random.Random(secrets.randbits(64))
+            selected = exam_selection(rng)
+            session_id = db_conn.execute("INSERT INTO sessions(mode, started_at, total, target) VALUES ('exam', ?, 30, 30)", (iso(now_utc()),)).lastrowid
+            for position, item in enumerate(selected):
+                variant = choose_variant(item, None, rng)
+                db_conn.execute("INSERT INTO exam_items(session_id, position, concept_id, variant_id, displayed_choice_order) VALUES (?, ?, ?, ?, ?)", (session_id, position, item["concept_id"], variant["variant_id"], json.dumps(choice_order(variant, rng))))
+            return redirect(url_for("exam", session_id=session_id))
     except ValueError as exc:
-        db_conn.execute("ROLLBACK")
         flash(str(exc), "error")
         return redirect(url_for("dashboard"))
     finally:
@@ -380,20 +430,22 @@ def exam_start():
 def exam_answer():
     db_conn = db()
     try:
-        session = session_row(db_conn, request.form.get("session_id", type=int), "exam")
-        if session["submitted"]:
-            return redirect(url_for("exam_results", session_id=session["id"]))
+        session_id = required_form_session_id()
         position = request.form.get("position", type=int)
         selected = request.form.get("choice_id", "")
-        row = db_conn.execute("SELECT * FROM exam_items WHERE session_id=? AND position=?", (session["id"], position)).fetchone()
-        if row is None:
-            abort(404)
-        _, variant = variant_index()[(row["concept_id"], row["variant_id"])]
-        if selected and selected not in {choice["id"] for choice in variant["choices"]}:
-            abort(400)
-        db_conn.execute("UPDATE exam_items SET selected_choice_id=? WHERE session_id=? AND position=?", (selected or None, session["id"], position))
-        next_position = min(position + 1, 29)
-        return redirect(url_for("exam", session_id=session["id"], position=next_position))
+        with serialized_write(db_conn):
+            session = session_row(db_conn, session_id, "exam")
+            if session["submitted"]:
+                return redirect(url_for("exam_results", session_id=session["id"]))
+            row = db_conn.execute("SELECT * FROM exam_items WHERE session_id=? AND position=?", (session["id"], position)).fetchone()
+            if row is None:
+                abort(404)
+            _, variant = variant_index()[(row["concept_id"], row["variant_id"])]
+            if selected and selected not in {choice["id"] for choice in variant["choices"]}:
+                abort(400)
+            db_conn.execute("UPDATE exam_items SET selected_choice_id=? WHERE session_id=? AND position=?", (selected or None, session["id"], position))
+            next_position = min(position + 1, 29)
+            return redirect(url_for("exam", session_id=session["id"], position=next_position))
     finally:
         db_conn.close()
 
@@ -402,21 +454,22 @@ def exam_answer():
 def exam_submit():
     db_conn = db()
     try:
-        session = session_row(db_conn, request.form.get("session_id", type=int), "exam")
-        if session["submitted"]:
+        session_id = required_form_session_id()
+        with serialized_write(db_conn):
+            session = session_row(db_conn, session_id, "exam")
+            if session["submitted"]:
+                return redirect(url_for("exam_results", session_id=session["id"]))
+            now = now_utc()
+            items = db_conn.execute("SELECT * FROM exam_items WHERE session_id=? ORDER BY position", (session["id"],)).fetchall()
+            score = 0
+            for row in items:
+                item, variant = variant_index()[(row["concept_id"], row["variant_id"])]
+                selected = row["selected_choice_id"] or ""
+                # exam_items do not record when each question was displayed, so response_ms is unknown.
+                correct = apply_attempt(db_conn, session["id"], "exam", item, variant, selected, json.loads(row["displayed_choice_order"]), session["started_at"], now)
+                score += int(correct)
+            db_conn.execute("UPDATE sessions SET submitted=1, ended_at=?, score=?, total=30 WHERE id=?", (iso(now), score, session["id"]))
             return redirect(url_for("exam_results", session_id=session["id"]))
-        db_conn.execute("BEGIN")
-        now = now_utc()
-        items = db_conn.execute("SELECT * FROM exam_items WHERE session_id=? ORDER BY position", (session["id"],)).fetchall()
-        score = 0
-        for row in items:
-            item, variant = variant_index()[(row["concept_id"], row["variant_id"])]
-            selected = row["selected_choice_id"] or ""
-            correct = apply_attempt(db_conn, session["id"], "exam", item, variant, selected, json.loads(row["displayed_choice_order"]), session["started_at"], now)
-            score += int(correct)
-        db_conn.execute("UPDATE sessions SET submitted=1, ended_at=?, score=?, total=30 WHERE id=?", (iso(now), score, session["id"]))
-        db_conn.execute("COMMIT")
-        return redirect(url_for("exam_results", session_id=session["id"]))
     finally:
         db_conn.close()
 
@@ -450,11 +503,15 @@ def settings_page():
     db_conn = db()
     try:
         if request.method == "POST":
-            session_length = max(5, min(50, int(request.form.get("session_length", "20"))))
-            local_test = request.form.get("test_at", "").strip()
-            test_value = ""
-            if local_test:
-                test_value = iso(datetime.fromisoformat(local_test).replace(tzinfo=LOCAL_ZONE).astimezone(timezone.utc))
+            try:
+                session_length = max(5, min(50, int(request.form.get("session_length", "20"))))
+                local_test = request.form.get("test_at", "").strip()
+                test_value = ""
+                if local_test:
+                    test_value = iso(datetime.fromisoformat(local_test).replace(tzinfo=LOCAL_ZONE).astimezone(timezone.utc))
+            except (TypeError, ValueError, OverflowError):
+                flash("Settings rejected. Check the study length and test date.", "error")
+                return redirect(url_for("settings_page"))
             db_conn.execute("INSERT OR REPLACE INTO settings(key,value) VALUES ('session_length',?)", (str(session_length),))
             db_conn.execute("INSERT OR REPLACE INTO settings(key,value) VALUES ('test_at',?)", (test_value,))
             flash("Settings saved.", "success")
@@ -494,7 +551,7 @@ def import_route():
         finally:
             db_conn.close()
         flash("Progress restored.", "success")
-    except (ValueError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+    except (ValueError, json.JSONDecodeError, UnicodeDecodeError, OverflowError, sqlite3.Error) as exc:
         flash(f"Import rejected: {exc}", "error")
     return redirect(url_for("settings_page"))
 
@@ -511,6 +568,12 @@ def reset_route():
         db_conn.close()
     flash("Learner progress cleared. Your content and settings remain.", "success")
     return redirect(url_for("settings_page"))
+
+
+@app.errorhandler(RequestEntityTooLarge)
+def request_entity_too_large(_error):
+    flash("Import rejected. The uploaded file is too large.", "error")
+    return render_template("error.html", code=413, message="That import is too large. Choose a smaller progress export."), 413
 
 
 @app.get("/source/guide.pdf")

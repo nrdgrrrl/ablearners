@@ -7,8 +7,8 @@
     <h1>Build the kind of recall<br><em>that holds at the wheel.</em></h1>
     <p class="hero-copy">Short, focused rounds with feedback when it matters. Missed concepts come back after a useful pause.</p>
     <div class="hero-actions">
-      <form action="{{ url_for('study_start') }}" method="post"><button class="button button-primary button-large" type="submit">Start a study round <span aria-hidden="true">↗</span></button></form>
-      <form action="{{ url_for('exam_start') }}" method="post"><button class="button button-ghost button-large" type="submit">Take a practice exam</button></form>
+      <form action="{{ url_for('study_start') }}" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button button-primary button-large" type="submit">Start a study round <span aria-hidden="true">↗</span></button></form>
+      <form action="{{ url_for('exam_start') }}" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button button-ghost button-large" type="submit">Take a practice exam</button></form>
     </div>
   </div>
   <div class="road-illustration" aria-hidden="true"><span class="road-sun"></span><span class="road-line"></span><span class="road-horizon"></span><span class="road-sign sign-yield"><span class="sign-label">YIELD</span></span></div>
