@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Your study overview{% endblock %}
+{% block content %}
+<section class="hero dashboard-hero">
+  <div>
+    <p class="eyebrow">CLASS 7 KNOWLEDGE TEST</p>
+    <h1>Build the kind of recall<br><em>that holds at the wheel.</em></h1>
+    <p class="hero-copy">Short, focused rounds with feedback when it matters. Missed concepts come back after a useful pause.</p>
+    <div class="hero-actions">
+      <form action="{{ url_for('study_start') }}" method="post"><button class="button button-primary button-large" type="submit">Start a study round <span aria-hidden="true">↗</span></button></form>
+      <form action="{{ url_for('exam_start') }}" method="post"><button class="button button-ghost button-large" type="submit">Take a practice exam</button></form>
+    </div>
+  </div>
+  <div class="road-illustration" aria-hidden="true"><span class="road-sun"></span><span class="road-line"></span><span class="road-horizon"></span><span class="road-sign sign-yield">YIELD</span></div>
+</section>
+
+<section class="stat-grid" aria-label="Study progress">
+  <article class="stat-card stat-accent"><span class="stat-label">Due now</span><strong>{{ due }}</strong><span class="stat-note">concepts ready to revisit</span></article>
+  <article class="stat-card"><span class="stat-label">Unseen</span><strong>{{ unseen }}</strong><span class="stat-note">of {{ total_concepts }} in your bank</span></article>
+  <article class="stat-card"><span class="stat-label">First-attempt accuracy</span><strong>{{ accuracy ~ '%' if accuracy is not none else '—' }}</strong><span class="stat-note">retrievals, not second tries</span></article>
+  <article class="stat-card readiness-card"><span class="stat-label">Readiness signal</span><strong>{{ 'On track' if readiness else 'In progress' }}</strong><span class="stat-note">a gentle guide, never a gate</span></article>
+</section>
+
+<div class="content-grid">
+  <section class="panel weak-panel">
+    <div class="panel-heading"><div><p class="eyebrow">WHERE TO FOCUS</p><h2>Weak spots</h2></div><span class="panel-icon" aria-hidden="true">◎</span></div>
+    {% if weak_topics %}
+      <div class="topic-list">
+      {% for topic, data in weak_topics %}
+        <div class="topic-row"><div><strong>{{ topic|replace('-', ' ')|title }}</strong><span>{{ data.lapses }} lapse{{ '' if data.lapses == 1 else 's' }}</span></div><span class="topic-score">{{ ((data.correct / data.seen) * 100)|round|int if data.seen else 0 }}%</span></div>
+      {% endfor %}
+      </div>
+    {% else %}
+      <div class="empty-state"><span class="empty-icon">✦</span><p>Your first round will reveal where to focus.</p></div>
+    {% endif %}
+  </section>
+  <section class="panel exam-panel">
+    <div class="panel-heading"><div><p class="eyebrow">TEST-LIKE PRACTICE</p><h2>Recent exams</h2></div><span class="panel-icon" aria-hidden="true">▤</span></div>
+    {% if exams %}
+      <div class="exam-history">{% for exam in exams %}<a class="history-row" href="{{ url_for('exam_results', session_id=exam.id) }}"><span class="history-score {{ 'pass' if exam.score >= 25 else 'miss' }}">{{ exam.score }}/30</span><span><strong>{{ 'Passed' if exam.score >= 25 else 'Keep practising' }}</strong><small>{{ exam.ended_at|localtime }}</small></span><span class="row-arrow">→</span></a>{% endfor %}</div>
+    {% else %}<div class="empty-state"><span class="empty-icon">◌</span><p>No exam scores yet. Take one when you want a clear baseline.</p></div>{% endif %}
+  </section>
+</div>
+
+<section class="notice-strip"><span class="notice-dot" aria-hidden="true"></span><div><strong>{{ test_countdown if test_countdown else 'Set a test date to make reviews more timely.' }}</strong><p>Alberta's official test is 30 multiple-choice questions; 25 correct answers is a pass.</p></div><a href="{{ url_for('settings_page') }}">Open settings →</a></section>
+{% endblock %}

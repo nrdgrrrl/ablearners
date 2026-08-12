@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Study · Question {{ position }}{% endblock %}
+{% block content %}
+<div class="study-topline"><a class="back-link" href="{{ url_for('dashboard') }}">← Overview</a><span class="mode-pill">Study round</span><span class="progress-label">Question {{ position }}{% if session.target %} of about {{ session.target }}{% endif %}</span></div>
+<div class="progress-track"><span style="width: {{ [((position / session.target) * 100), 100]|min }}%"></span></div>
+<section class="question-layout">
+  <div class="question-main">
+    <p class="eyebrow question-topic">{{ item.topic|replace('-', ' ')|upper }}</p>
+    <h1 class="question-prompt">{{ variant.prompt }}</h1>
+    {% if not answered %}
+      <p class="question-instruction">Choose the best answer. You’ll get one first attempt.</p>
+      <form class="answer-stack" action="{{ url_for('study_answer') }}" method="post" data-answer-form>
+        <input type="hidden" name="session_id" value="{{ session.id }}"><input type="hidden" name="position" value="{{ db_position }}">
+        {% for choice in choices %}<button class="answer-card" type="submit" name="choice_id" value="{{ choice.id }}"><span class="choice-key">{{ loop.index }}</span><span>{{ choice.text }}</span></button>{% endfor %}
+      </form>
+      <p class="keyboard-hint"><kbd>1</kbd>–<kbd>4</kbd> to answer</p>
+    {% else %}
+      <div class="answer-stack answer-review" aria-label="Answer review">
+        {% for choice in choices %}<div class="answer-card review-choice {{ 'choice-correct' if choice.id == variant.correct_choice_id else 'choice-selected' if choice.id == item_row.selected_choice_id else '' }}"><span class="choice-key">{{ loop.index }}</span><span>{{ choice.text }}</span>{% if choice.id == variant.correct_choice_id %}<span class="choice-status">✓ Correct answer</span>{% elif choice.id == item_row.selected_choice_id %}<span class="choice-status">× Your answer</span>{% endif %}</div>{% endfor %}
+      </div>
+      <aside class="feedback-card {{ 'feedback-good' if item_row.correct else 'feedback-retry' }}" aria-live="polite"><div class="feedback-heading"><span class="feedback-symbol" aria-hidden="true">{{ '✓' if item_row.correct else '↺' }}</span><div><strong>{{ 'Good retrieval.' if item_row.correct else 'This one needs another pass.' }}</strong><span>{{ 'First attempt correct' if item_row.correct else 'The concept is queued for a spaced retry' }}</span></div></div><p>{{ item.explanation }}</p><div class="source-line"><span>Source</span>{% for ref in item.source_refs %}<a href="{{ url_for('source_guide') }}#page={{ ref.pdf_page }}" target="_blank" rel="noreferrer">Driver’s Guide · p. {{ ref.printed_page or ref.pdf_page }} ↗</a>{% endfor %}</div></aside>
+      <form action="{{ url_for('study_next') }}" method="post"><input type="hidden" name="session_id" value="{{ session.id }}"><button class="button button-primary button-large next-button" type="submit">Next question <span aria-hidden="true">→</span></button></form>
+      <p class="keyboard-hint"><kbd>Enter</kbd> to continue</p>
+    {% endif %}
+  </div>
+  <aside class="study-aside"><div class="aside-card"><span class="aside-number">{{ session.target }}</span><strong>first presentations</strong><p>Missed concepts return after five other attempts and a short time gap.</p></div><div class="aside-road" aria-hidden="true"><span></span></div></aside>
+</section>
+{% endblock %}

@@ -1,0 +1,30 @@
+{
+  "resource_url": "https://open.alberta.ca/publications/drivers-guide",
+  "direct_pdf_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+  "title": "Driver's Guide: Cars and Light Trucks",
+  "edition": "2026-06-15",
+  "publication_date": "May 2026",
+  "update_date": "2026-06-15",
+  "downloaded_at": "2026-08-12T00:15:14.006598+00:00",
+  "http_last_modified": "Mon, 15 Jun 2026 17:01:39 GMT",
+  "sha256": "44674c9522de5fc61adb3a37a45b9cad549ebb941dd526b275b226fbc4b4d7d9",
+  "file_size_bytes": 4732980,
+  "pdf_page_count": 126,
+  "file": "sources/alberta-drivers-guide-2026.pdf",
+  "source_check": {
+    "knowledge_test_page": "https://www.alberta.ca/drivers-knowledge-test",
+    "class_7_page": "https://www.alberta.ca/class-7-learners-licence",
+    "guides_overview": "https://www.alberta.ca/driver-guides-overview-and-pdf-versions",
+    "verified_at": "2026-08-12T00:15:14.035659+00:00",
+    "documented_test_questions": 30,
+    "documented_passing_score": 25
+  },
+  "extraction": {
+    "tool": "pdftotext",
+    "command": "pdftotext -raw -enc UTF-8",
+    "page_count": 126,
+    "visual_page_count": 38,
+    "render_dpi": 120,
+    "output": "sources/extracted-pages.jsonl"
+  }
+}

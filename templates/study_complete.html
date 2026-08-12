@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Round complete{% endblock %}
+{% block content %}
+<section class="completion-card"><span class="completion-mark" aria-hidden="true">✓</span><p class="eyebrow">ROUND COMPLETE</p><h1>Nice work. Let the road settle.</h1><p>Your first presentations are done. {{ due_later }} concept{{ '' if due_later == 1 else 's' }} remain scheduled for a later review.</p><div class="hero-actions"><form action="{{ url_for('study_start') }}" method="post"><button class="button button-primary button-large" type="submit">Start another round →</button></form><a class="button button-ghost button-large" href="{{ url_for('dashboard') }}">Back to overview</a></div></section>
+{% endblock %}
