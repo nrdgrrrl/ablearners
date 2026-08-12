@@ -7,6 +7,7 @@
   <div class="question-main">
     <p class="eyebrow question-topic">{{ item.topic|replace('-', ' ')|upper }}</p>
     <h1 class="question-prompt">{{ variant.prompt }}</h1>
+    {% if variant.image %}<figure class="question-visual"><img src="{{ url_for('static', filename=variant.image) }}" alt="{{ variant.image_alt or variant.prompt }}"></figure>{% endif %}
     <p class="question-instruction">Select one answer. Feedback is held until you submit the exam.</p>
     <form class="answer-stack" action="{{ url_for('exam_answer') }}" method="post" data-answer-form>
       <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="session_id" value="{{ session.id }}"><input type="hidden" name="position" value="{{ position }}">

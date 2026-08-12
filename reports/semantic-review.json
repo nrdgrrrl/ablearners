@@ -1,6 +1,6 @@
 {
   "review_batch": "initial-bank-v1",
-  "reviewed_at": "2026-08-12T02:47:32.904252+00:00",
+  "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
   "method": "fresh-context deterministic review of prompt, choices, explanation, facts, and exact excerpts",
   "semantic_correctness_claim": false,
   "candidate_count": 118,

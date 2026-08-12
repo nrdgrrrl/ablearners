@@ -110,6 +110,8 @@ h3 { font-size: 1.15rem; }
 .question-layout, .exam-layout { max-width: 1050px; margin: 3.5rem auto 0; display: grid; grid-template-columns: minmax(0, 720px) 240px; gap: 4rem; }
 .question-topic { margin-bottom: 1.2rem; }
 .question-prompt { max-width: 720px; margin-bottom: .8rem; font-size: clamp(1.9rem, 4vw, 3rem); }
+.question-visual { max-width: 520px; margin: 1.2rem 0 1.3rem; padding: .75rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.question-visual img { display: block; width: 100%; max-height: 320px; object-fit: contain; }
 .question-instruction { color: var(--muted); font-size: .95rem; }
 .answer-stack { display: grid; gap: .7rem; margin-top: 1.8rem; }
 .answer-card { width: 100%; min-height: 68px; padding: .85rem 1rem; border: 1px solid #ccd9d4; border-radius: 11px; color: var(--ink); background: var(--card); text-align: left; display: flex; align-items: center; gap: .9rem; font-size: .95rem; transition: border-color .16s ease, background .16s ease, transform .16s ease, box-shadow .16s ease; }
