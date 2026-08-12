@@ -190,12 +190,11 @@ def next_study_item(db_conn, session_id: int, rng: random.Random) -> bool:
     previous_variant = items[-1]["variant_id"] if items else None
     presented = {item["concept_id"] for item in items}
     now = now_utc()
-    # A missed concept already presented in this session may re-enter once eligible.
+    # A missed concept already presented in this session may re-enter whenever eligible.
     attempt_count = db_conn.execute("SELECT COUNT(*) AS n FROM attempts").fetchone()["n"]
     eligible_retry = None
     progress_rows = {row["concept_id"]: row for row in db_conn.execute("SELECT * FROM concept_progress")}
-    retried = {item["concept_id"] for item in items if item["is_retry"]}
-    for concept_id in presented - retried:
+    for concept_id in presented:
         row = progress_rows.get(concept_id)
         if row and row["lapses"] and is_eligible(progress_from_row(row), now, attempt_count):
             eligible_retry = concept_id
