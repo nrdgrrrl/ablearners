@@ -11,10 +11,26 @@
     "extraction": {
       "tool": "pdftotext",
       "command": "pdftotext -raw -enc UTF-8",
+      "image_metadata_tool": "pdfimages -list",
       "page_count": 126,
-      "visual_page_count": 38,
+      "visual_page_count": 43,
+      "image_metadata_page_count": 7,
       "render_dpi": 120,
       "output": "sources/extracted-pages.jsonl"
+    },
+    "integrity": {
+      "file": "/home/victoria/projects/ablearners/sources/alberta-drivers-guide-2026.pdf",
+      "manifest_sha256": "44674c9522de5fc61adb3a37a45b9cad549ebb941dd526b275b226fbc4b4d7d9",
+      "actual_sha256": "44674c9522de5fc61adb3a37a45b9cad549ebb941dd526b275b226fbc4b4d7d9",
+      "sha256_match": true,
+      "manifest_file_size_bytes": 4732980,
+      "actual_file_size_bytes": 4732980,
+      "file_size_match": true,
+      "actual_pdf_page_count": 126,
+      "manifest_pdf_page_count": 126,
+      "pdf_page_count_match": true,
+      "extracted_jsonl_count": 126,
+      "manifest_extracted_page_count": 126
     }
   },
   "counts": {

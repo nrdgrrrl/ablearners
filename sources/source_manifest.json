@@ -22,8 +22,10 @@
   "extraction": {
     "tool": "pdftotext",
     "command": "pdftotext -raw -enc UTF-8",
+    "image_metadata_tool": "pdfimages -list",
     "page_count": 126,
-    "visual_page_count": 38,
+    "visual_page_count": 43,
+    "image_metadata_page_count": 7,
     "render_dpi": 120,
     "output": "sources/extracted-pages.jsonl"
   }

@@ -1,7 +1,8 @@
 {
   "review_batch": "initial-bank-v1",
-  "reviewed_at": "2026-08-12T00:30:41.398239+00:00",
-  "method": "fresh-context review of prompt, choices, explanation, facts, and exact excerpts",
+  "reviewed_at": "2026-08-12T01:18:57.150175+00:00",
+  "method": "fresh-context deterministic review of prompt, choices, explanation, facts, and exact excerpts",
+  "semantic_correctness_claim": false,
   "candidate_count": 118,
   "passed_count": 118,
   "rejected_count": 0,

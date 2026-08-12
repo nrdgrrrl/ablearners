@@ -5,8 +5,10 @@ from __future__ import annotations
 
 import argparse
 import difflib
+import hashlib
 import json
 import re
+import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -35,6 +37,116 @@ def load_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def pdf_page_count(path: Path) -> int:
+    result = subprocess.run(["pdfinfo", str(path)], check=True, capture_output=True, text=True)
+    for line in result.stdout.splitlines():
+        if line.startswith("Pages:"):
+            return int(line.split(":", 1)[1].strip())
+    raise ValueError("pdfinfo did not report a page count")
+
+
+def source_path(manifest: dict) -> Path:
+    declared = manifest.get("file")
+    if not isinstance(declared, str) or not declared:
+        raise ValueError("source manifest does not declare a PDF file")
+    path = Path(declared)
+    return (path if path.is_absolute() else ROOT / path).resolve()
+
+
+def validate_source_integrity(manifest: dict, pages_path: Path) -> tuple[list[dict], dict, list[str]]:
+    """Verify manifest identity and every extracted/rendered source artifact."""
+
+    errors: list[str] = []
+    integrity: dict[str, object] = {}
+    try:
+        pdf = source_path(manifest)
+    except ValueError as exc:
+        return [], integrity, [str(exc)]
+    if not pdf.is_file():
+        return [], integrity, [f"source PDF is missing: {pdf}"]
+
+    actual_hash = sha256(pdf)
+    actual_size = pdf.stat().st_size
+    integrity.update(
+        {
+            "file": str(pdf),
+            "manifest_sha256": manifest.get("sha256"),
+            "actual_sha256": actual_hash,
+            "sha256_match": manifest.get("sha256") == actual_hash,
+            "manifest_file_size_bytes": manifest.get("file_size_bytes"),
+            "actual_file_size_bytes": actual_size,
+            "file_size_match": manifest.get("file_size_bytes") == actual_size,
+        }
+    )
+    if manifest.get("sha256") != actual_hash:
+        errors.append("source PDF SHA-256 does not match source_manifest.json")
+    if manifest.get("file_size_bytes") != actual_size:
+        errors.append("source PDF file size does not match source_manifest.json")
+    try:
+        actual_pages = pdf_page_count(pdf)
+        integrity["actual_pdf_page_count"] = actual_pages
+        integrity["manifest_pdf_page_count"] = manifest.get("pdf_page_count")
+        integrity["pdf_page_count_match"] = manifest.get("pdf_page_count") == actual_pages
+        if manifest.get("pdf_page_count") != actual_pages:
+            errors.append("source PDF page count does not match source_manifest.json")
+    except (FileNotFoundError, OSError, subprocess.CalledProcessError, ValueError) as exc:
+        actual_pages = None
+        integrity["pdf_page_count_error"] = str(exc)
+        errors.append(f"could not verify source PDF page count: {exc}")
+
+    try:
+        page_records = load_jsonl(pages_path)
+    except (OSError, json.JSONDecodeError) as exc:
+        return [], integrity, errors + [f"could not load extracted pages: {exc}"]
+    extraction = manifest.get("extraction") or {}
+    declared_extracted_count = extraction.get("page_count")
+    integrity["extracted_jsonl_count"] = len(page_records)
+    integrity["manifest_extracted_page_count"] = declared_extracted_count
+    if declared_extracted_count != len(page_records):
+        errors.append("extracted JSONL count does not match source_manifest.json")
+    if actual_pages is not None and len(page_records) != actual_pages:
+        errors.append("extracted JSONL count does not match the source PDF page count")
+    declared_output = extraction.get("output")
+    if isinstance(declared_output, str):
+        output_path = Path(declared_output)
+        output_path = (output_path if output_path.is_absolute() else ROOT / output_path).resolve()
+        if output_path != pages_path.resolve():
+            errors.append("source manifest extraction output does not match the validated JSONL")
+
+    seen_pages: set[int] = set()
+    for record in page_records:
+        page = record.get("pdf_page")
+        if not isinstance(page, int) or page < 1:
+            errors.append("extracted page record has an invalid pdf_page")
+            continue
+        if page in seen_pages:
+            errors.append(f"extracted page {page} is duplicated")
+        seen_pages.add(page)
+        rendered = record.get("rendered_image")
+        if rendered is None:
+            if record.get("visual_content"):
+                errors.append(f"visual page {page} has no rendered image path")
+            continue
+        if not isinstance(rendered, str) or not rendered:
+            errors.append(f"page {page} has an invalid rendered image path")
+            continue
+        render_path = Path(rendered)
+        render_path = (render_path if render_path.is_absolute() else ROOT / render_path).resolve()
+        if not render_path.is_file():
+            errors.append(f"rendered image for page {page} is missing: {rendered}")
+    if actual_pages is not None and seen_pages != set(range(1, actual_pages + 1)):
+        errors.append("extracted JSONL does not contain exactly one record for every PDF page")
+    return page_records, integrity, errors
+
+
 def validate(
     bank_path: Path = ROOT / "data" / "questions.json",
     facts_path: Path = ROOT / "data" / "facts.jsonl",
@@ -47,8 +159,11 @@ def validate(
     bank = json.loads(bank_path.read_text(encoding="utf-8"))
     facts_list = load_jsonl(facts_path)
     facts = {fact.get("fact_id"): fact for fact in facts_list}
-    pages = {item.get("pdf_page"): item.get("normalized_text", "") for item in load_jsonl(pages_path)}
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    page_records, source_integrity, source_errors = validate_source_integrity(manifest, pages_path)
+    pages = {item.get("pdf_page"): item.get("normalized_text", "") for item in page_records}
     errors: list[str] = []
+    errors.extend(source_errors)
     rejected: list[dict] = []
     concept_ids: set[str] = set()
     variant_ids: set[str] = set()
@@ -81,9 +196,14 @@ def validate(
         if item.get("status") != "verified":
             item_errors.append("active item is not verified")
         verification = item.get("verification") or {}
-        required_checks = {"source_excerpt_match", "single_correct_answer", "distractor_review", "semantic_source_review"}
+        required_checks = {
+            "source_excerpt_match",
+            "choice_set_integrity",
+            "distractor_rationales_present",
+            "fact_reference_resolves",
+        }
         if verification.get("verdict") != "pass" or not required_checks.issubset(set(verification.get("checks", []))):
-            item_errors.append("independent semantic review did not pass")
+            item_errors.append("independent deterministic review did not pass")
         else:
             verification_passes += 1
         fact_ids = item.get("fact_ids") or []
@@ -158,7 +278,6 @@ def validate(
     if rejected:
         errors.append(f"{len(rejected)} active concepts failed deterministic checks")
 
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     report = {
         "passed": not errors,
         "errors": errors,
@@ -170,6 +289,7 @@ def validate(
             "sha256": manifest.get("sha256"),
             "pdf_page_count": manifest.get("pdf_page_count"),
             "extraction": manifest.get("extraction"),
+            "integrity": source_integrity,
         },
         "counts": {
             "facts": len(facts_list),
@@ -200,7 +320,7 @@ def validate(
             "",
             f"**Result:** {'PASS' if report['passed'] else 'FAIL'}",
             f"**Guide SHA-256:** `{manifest.get('sha256')}`",
-            f"**Guide pages:** {manifest.get('pdf_page_count')} (extracted {manifest.get('extraction', {}).get('page_count', '?')})",
+            f"**Guide pages:** {manifest.get('pdf_page_count')} (extracted {len(page_records)})",
             "",
             "## Bank counts",
             "",
