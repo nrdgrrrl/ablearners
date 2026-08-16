@@ -31,6 +31,48 @@ def test_visual_questions_require_existing_image_assets(tmp_path):
     assert "traffic.signals.solid-red.v1: missing image asset: visuals/missing-image.png" in rejected
 
 
+def test_visual_questions_require_provenance_and_alt_text(tmp_path):
+    bank = json.loads((ROOT / "data/questions.json").read_text(encoding="utf-8"))
+    variant = next(variant for item in bank for variant in item["variants"] if variant.get("image"))
+    variant["image_alt"] = ""
+    bank_path = tmp_path / "questions.json"
+    bank_path.write_text(json.dumps(bank), encoding="utf-8")
+
+    report = validate(bank_path=bank_path, minimum_concepts=0, minimum_variants=0, write_reports=False)
+
+    rejected = {reason for item in report["rejected_items"] for reason in item["reasons"]}
+    assert f"{variant['variant_id']}: missing image alt text" in rejected
+
+    variant["image_alt"] = "Traffic signal showing a solid red light."
+    variant["image_provenance"]["sha256"] = "bogus"
+    bank_path.write_text(json.dumps(bank), encoding="utf-8")
+    report = validate(bank_path=bank_path, minimum_concepts=0, minimum_variants=0, write_reports=False)
+    rejected = {reason for item in report["rejected_items"] for reason in item["reasons"]}
+    assert f"{variant['variant_id']}: embedded visual provenance is stale" in rejected
+
+    variant["image_provenance"]["sha256"] = "cc32e132fd724daf5799a962060e6f9cdca74fd240a83fa13a6b3570b58a0d31"
+    variant["image_alt"] = "A traffic light."
+    bank_path.write_text(json.dumps(bank), encoding="utf-8")
+    report = validate(bank_path=bank_path, minimum_concepts=0, minimum_variants=0, write_reports=False)
+    rejected = {reason for item in report["rejected_items"] for reason in item["reasons"]}
+    assert f"{variant['variant_id']}: image alt text does not match provenance: {variant['image']}" in rejected
+
+
+def test_visual_concepts_require_an_image_on_every_variant(tmp_path):
+    bank = json.loads((ROOT / "data/questions.json").read_text(encoding="utf-8"))
+    item = next(item for item in bank if item["question_type"] == "sign-signal-road-marking" and len(item["variants"]) > 1)
+    item["variants"][1]["image"] = None
+    item["variants"][1]["image_alt"] = None
+    item["variants"][1]["image_provenance"] = None
+    bank_path = tmp_path / "questions.json"
+    bank_path.write_text(json.dumps(bank), encoding="utf-8")
+
+    report = validate(bank_path=bank_path, minimum_concepts=0, minimum_variants=0, write_reports=False)
+
+    rejected = {reason for item in report["rejected_items"] for reason in item["reasons"]}
+    assert f"{item['variants'][1]['variant_id']}: visual concept variant is missing an image asset" in rejected
+
+
 def test_source_manifest_and_extracted_pages_exist():
     assert (ROOT / "sources" / "source_manifest.json").exists()
     assert (ROOT / "sources" / "extracted-pages.jsonl").exists()

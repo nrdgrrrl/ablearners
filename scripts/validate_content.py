@@ -13,6 +13,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+VISUAL_PROVENANCE_PATH = ROOT / "data" / "visual-provenance.json"
 TOPICS = {
     "licensing-information",
     "traffic-control",
@@ -160,11 +161,27 @@ def validate(
     facts_list = load_jsonl(facts_path)
     facts = {fact.get("fact_id"): fact for fact in facts_list}
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    provenance_errors: list[str] = []
+    try:
+        visual_provenance = json.loads(VISUAL_PROVENANCE_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        visual_provenance = {"source": {}, "assets": {}}
+        provenance_errors.append(f"could not load visual provenance: {exc}")
+    provenance_source = visual_provenance.get("source") or {}
+    provenance_assets = visual_provenance.get("assets") or {}
+    provenance_alt_texts = visual_provenance.get("alt_texts") or {}
+    if provenance_source.get("source_url") != manifest.get("direct_pdf_url"):
+        provenance_errors.append("visual provenance source URL does not match source_manifest.json")
+    if provenance_source.get("sha256") != manifest.get("sha256"):
+        provenance_errors.append("visual provenance source SHA-256 does not match source_manifest.json")
+    if set(provenance_alt_texts) != set(provenance_assets):
+        provenance_errors.append("visual provenance alt-text coverage does not match asset coverage")
     page_records, source_integrity, source_errors = validate_source_integrity(manifest, pages_path)
     pages = {item.get("pdf_page"): item.get("normalized_text", "") for item in page_records}
     static_root = (ROOT / "static").resolve()
     errors: list[str] = []
     errors.extend(source_errors)
+    errors.extend(provenance_errors)
     rejected: list[dict] = []
     concept_ids: set[str] = set()
     variant_ids: set[str] = set()
@@ -175,6 +192,7 @@ def validate(
     visual_concepts: set[str] = set()
     rule_concepts: set[str] = set()
     verification_passes = 0
+    asset_hashes: dict[str, str] = {}
 
     for item in bank:
         concept_id = item.get("concept_id")
@@ -267,7 +285,37 @@ def validate(
                     elif not isinstance(variant.get("image_alt"), str) or not variant["image_alt"].strip():
                         item_errors.append(f"{variant_id}: missing image alt text")
                     else:
-                        has_valid_image = True
+                        expected_alt = provenance_alt_texts.get(image)
+                        if expected_alt is None:
+                            item_errors.append(f"{variant_id}: missing provenance alt text: {image}")
+                        elif variant["image_alt"] != expected_alt:
+                            item_errors.append(f"{variant_id}: image alt text does not match provenance: {image}")
+                        asset = provenance_assets.get(image)
+                        if not isinstance(asset, dict):
+                            item_errors.append(f"{variant_id}: missing visual provenance: {image}")
+                        else:
+                            required_provenance = {"source_page", "source_url", "crop_identity", "sha256"}
+                            if not required_provenance.issubset(asset):
+                                item_errors.append(f"{variant_id}: incomplete visual provenance: {image}")
+                            if asset.get("source_url") != manifest.get("direct_pdf_url"):
+                                item_errors.append(f"{variant_id}: visual provenance URL does not match source PDF")
+                            if not isinstance(asset.get("source_page"), int) or asset["source_page"] < 1:
+                                item_errors.append(f"{variant_id}: visual provenance has invalid source page")
+                            crop_box = asset.get("crop_box")
+                            if not isinstance(crop_box, list) or len(crop_box) != 4 or any(not isinstance(value, int) or value <= 0 for value in crop_box[2:]):
+                                item_errors.append(f"{variant_id}: visual provenance has invalid crop box")
+                            if not isinstance(asset.get("crop_identity"), str) or not asset["crop_identity"].strip():
+                                item_errors.append(f"{variant_id}: visual provenance has no crop identity")
+                            bank_provenance = variant.get("image_provenance")
+                            if bank_provenance != asset:
+                                item_errors.append(f"{variant_id}: embedded visual provenance is stale")
+                            actual_hash = asset_hashes.setdefault(image, sha256(image_path))
+                            if asset.get("sha256") != actual_hash:
+                                item_errors.append(f"{variant_id}: visual provenance hash mismatch: {image}")
+                            else:
+                                has_valid_image = True
+            elif qtype == "sign-signal-road-marking":
+                item_errors.append(f"{variant_id}: visual concept variant is missing an image asset")
         if qtype == "sign-signal-road-marking":
             if not has_valid_image:
                 item_errors.append("visual concept has no valid image asset")
@@ -309,6 +357,16 @@ def validate(
             "pdf_page_count": manifest.get("pdf_page_count"),
             "extraction": manifest.get("extraction"),
             "integrity": source_integrity,
+        },
+        "visual_provenance": {
+            "path": str(VISUAL_PROVENANCE_PATH),
+            "asset_count": len(provenance_assets),
+            "embedded_variant_count": sum(
+                1
+                for item in bank
+                for variant in item.get("variants") or []
+                if variant.get("image_provenance")
+            ),
         },
         "counts": {
             "facts": len(facts_list),

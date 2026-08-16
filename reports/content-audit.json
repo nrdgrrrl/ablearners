@@ -33,6 +33,11 @@
       "manifest_extracted_page_count": 126
     }
   },
+  "visual_provenance": {
+    "path": "/home/victoria/projects/ablearners/data/visual-provenance.json",
+    "asset_count": 33,
+    "embedded_variant_count": 53
+  },
   "counts": {
     "facts": 118,
     "concepts": 118,

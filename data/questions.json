@@ -23,7 +23,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -40,6 +40,7 @@
         "prompt": "A learner asks when they may apply for a Class 7 licence. What is the minimum age?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -69,6 +70,7 @@
         "prompt": "A person is checking the earliest age for a Class 7 learner's licence. Which age meets the guide's minimum?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -119,7 +121,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -136,6 +138,7 @@
         "prompt": "A 17-year-old is applying for a first Class 7 licence. What additional requirement applies?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -165,6 +168,7 @@
         "prompt": "A 17-year-old otherwise meets the licensing requirements. What must be obtained before applying for a Class 7 licence?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -215,7 +219,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -232,6 +236,7 @@
         "prompt": "Who may supervise a Class 7 learner in the front passenger seat?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -261,6 +266,7 @@
         "prompt": "Where must the qualified supervisor sit while the learner drives?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -311,7 +317,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -328,6 +334,7 @@
         "prompt": "How long must a learner hold a Class 7 licence before moving to the next GDL stage?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -357,6 +364,7 @@
         "prompt": "A learner is planning to move beyond Class 7. What minimum holding period applies?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -407,7 +415,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -424,6 +432,7 @@
         "prompt": "During which time must a Class 7 learner not drive?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -453,6 +462,7 @@
         "prompt": "A learner plans a 2 a.m. drive home. What should they do?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -503,7 +513,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -520,6 +530,7 @@
         "prompt": "A learner's car has five seat belts. What is the maximum number of passengers the learner may carry?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -549,6 +560,7 @@
         "prompt": "A Class 7 learner wants to add another passenger, but every seat belt is already assigned. What does the rule allow?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -599,7 +611,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -616,6 +628,7 @@
         "prompt": "What alcohol and drug condition applies to a Class 7 learner while driving?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -645,6 +658,7 @@
         "prompt": "A Class 7 learner is about to drive with a supervising adult. Which statement is still required?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -695,7 +709,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -712,6 +726,7 @@
         "prompt": "At what demerit-point total does the guide say a GDL driver will be suspended?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -741,6 +756,7 @@
         "prompt": "A GDL driver's record reaches eight demerit points. What does the guide say happens at that threshold?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -791,7 +807,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -808,6 +824,7 @@
         "prompt": "How often may a learner take the Alberta knowledge test?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -858,7 +875,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -873,8 +890,20 @@
       {
         "variant_id": "traffic.signals.solid-red.v1",
         "prompt": "Where should a driver stop at a solid red light when a stop line is present?",
-        "image": "visuals/solid-red-light.svg",
+        "image": "visuals/guide-crops/solid-red-light.png",
         "image_alt": "Traffic signal showing a solid red light.",
+        "image_provenance": {
+          "source_page": 24,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-024-solid-red-horizontal-signal",
+          "crop_box": [
+            29,
+            503,
+            114,
+            55
+          ],
+          "sha256": "cc32e132fd724daf5799a962060e6f9cdca74fd240a83fa13a6b3570b58a0d31"
+        },
         "choices": [
           {
             "id": "a",
@@ -925,7 +954,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -940,8 +969,20 @@
       {
         "variant_id": "traffic.signals.right-on-red.v1",
         "prompt": "When may a driver turn right at a red light?",
-        "image": "visuals/solid-red-light.svg",
+        "image": "visuals/guide-crops/solid-red-light.png",
         "image_alt": "Traffic signal showing a solid red light.",
+        "image_provenance": {
+          "source_page": 24,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-024-solid-red-horizontal-signal",
+          "crop_box": [
+            29,
+            503,
+            114,
+            55
+          ],
+          "sha256": "cc32e132fd724daf5799a962060e6f9cdca74fd240a83fa13a6b3570b58a0d31"
+        },
         "choices": [
           {
             "id": "a",
@@ -969,8 +1010,20 @@
       {
         "variant_id": "traffic.signals.right-on-red.v2",
         "prompt": "The light is red and a driver wants to turn right. Which set of conditions must be met first?",
-        "image": "visuals/solid-red-light.svg",
+        "image": "visuals/guide-crops/solid-red-light.png",
         "image_alt": "Traffic signal showing a solid red light.",
+        "image_provenance": {
+          "source_page": 24,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-024-solid-red-horizontal-signal",
+          "crop_box": [
+            29,
+            503,
+            114,
+            55
+          ],
+          "sha256": "cc32e132fd724daf5799a962060e6f9cdca74fd240a83fa13a6b3570b58a0d31"
+        },
         "choices": [
           {
             "id": "a",
@@ -1021,7 +1074,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1036,8 +1089,20 @@
       {
         "variant_id": "traffic.signals.solid-yellow.v1",
         "prompt": "A driver approaches a solid yellow light and can stop safely. What should the driver do?",
-        "image": "visuals/solid-yellow-light.svg",
+        "image": "visuals/guide-crops/solid-yellow-light.png",
         "image_alt": "Traffic signal showing a solid yellow light.",
+        "image_provenance": {
+          "source_page": 24,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-024-solid-yellow-horizontal-signal",
+          "crop_box": [
+            315,
+            244,
+            114,
+            52
+          ],
+          "sha256": "d6de67b5e2fe882e2e4f190b561f288e9496fcaf4a459a7de01b5cd00776c3d5"
+        },
         "choices": [
           {
             "id": "a",
@@ -1088,7 +1153,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1105,6 +1170,18 @@
         "prompt": "What is required at a flashing yellow light?",
         "image": "visuals/guide-crops/flashing-yellow-light.png",
         "image_alt": "Traffic signal showing a flashing yellow light.",
+        "image_provenance": {
+          "source_page": 25,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-025-flashing-yellow-horizontal-signal",
+          "crop_box": [
+            344,
+            74,
+            115,
+            62
+          ],
+          "sha256": "a81162cf605a2d68a95cbb4f2a2e2b59fa68b291171a1e75a20cd33312690db5"
+        },
         "choices": [
           {
             "id": "a",
@@ -1155,7 +1232,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1172,6 +1249,18 @@
         "prompt": "How should a driver treat a flashing red traffic light?",
         "image": "visuals/guide-crops/flashing-red-light.png",
         "image_alt": "Traffic signal showing a flashing red light.",
+        "image_provenance": {
+          "source_page": 25,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-025-flashing-red-horizontal-signal",
+          "crop_box": [
+            59,
+            663,
+            117,
+            56
+          ],
+          "sha256": "ce44350199e215be9eaf16bcc99c46a2069aa24f28a849f7beef4a7ce73652b7"
+        },
         "choices": [
           {
             "id": "a",
@@ -1201,6 +1290,18 @@
         "prompt": "At a flashing red signal, what sequence should a driver follow before moving?",
         "image": "visuals/guide-crops/flashing-red-light.png",
         "image_alt": "Traffic signal showing a flashing red light.",
+        "image_provenance": {
+          "source_page": 25,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-025-flashing-red-horizontal-signal",
+          "crop_box": [
+            59,
+            663,
+            117,
+            56
+          ],
+          "sha256": "ce44350199e215be9eaf16bcc99c46a2069aa24f28a849f7beef4a7ce73652b7"
+        },
         "choices": [
           {
             "id": "a",
@@ -1251,7 +1352,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1268,6 +1369,18 @@
         "prompt": "A green arrow is lit while the main light is red. Which movement is allowed?",
         "image": "visuals/guide-crops/green-arrow-red-light.png",
         "image_alt": "Traffic signal showing a green arrow with a red light.",
+        "image_provenance": {
+          "source_page": 25,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-025-green-arrow-red-signal",
+          "crop_box": [
+            59,
+            452,
+            147,
+            52
+          ],
+          "sha256": "3173b80ff89e8069f93b8de90731714c56c863fb319ca01d0bcae23305353386"
+        },
         "choices": [
           {
             "id": "a",
@@ -1318,7 +1431,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1335,6 +1448,18 @@
         "prompt": "What may a driver do at a flashing green light?",
         "image": "visuals/guide-crops/flashing-green-light.png",
         "image_alt": "Traffic signal showing a flashing green light.",
+        "image_provenance": {
+          "source_page": 25,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-025-flashing-green-horizontal-signal",
+          "crop_box": [
+            344,
+            264,
+            116,
+            52
+          ],
+          "sha256": "a45726c591858ad86287e597ef85148504d212bb49b4886c60d4401a25676a99"
+        },
         "choices": [
           {
             "id": "a",
@@ -1385,7 +1510,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1402,6 +1527,18 @@
         "prompt": "What does a red X over a driving lane mean?",
         "image": "visuals/guide-crops/red-lane-x.png",
         "image_alt": "Red X lane-control signal.",
+        "image_provenance": {
+          "source_page": 26,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-026-red-lane-x",
+          "crop_box": [
+            315,
+            520,
+            103,
+            102
+          ],
+          "sha256": "17b2180edfd16003a091108863afa1125008d5b25078058c7bffdd76f7c65a16"
+        },
         "choices": [
           {
             "id": "a",
@@ -1452,7 +1589,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1469,6 +1606,18 @@
         "prompt": "What does a downward green lane arrow permit?",
         "image": "visuals/guide-crops/green-lane-arrow.png",
         "image_alt": "Downward green lane-control arrow.",
+        "image_provenance": {
+          "source_page": 26,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-026-downward-green-lane-arrow",
+          "crop_box": [
+            315,
+            793,
+            103,
+            103
+          ],
+          "sha256": "87e031083206db76f213ff808beea8262f36908933ce30c5aae7eaea89f12ed6"
+        },
         "choices": [
           {
             "id": "a",
@@ -1519,7 +1668,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1536,6 +1685,18 @@
         "prompt": "When yellow lights on a pedestrian-related sign are flashing, what maximum speed applies?",
         "image": "visuals/guide-crops/pedestrian-yellow-lights.png",
         "image_alt": "Pedestrian crossing sign with yellow lights.",
+        "image_provenance": {
+          "source_page": 26,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-026-pedestrian-crossing-sign-with-yellow-lights",
+          "crop_box": [
+            42,
+            410,
+            130,
+            83
+          ],
+          "sha256": "c15dd074459839a979dc81ba8d568b5482881f3dbfcf8b8b12d4ba67c35a336d"
+        },
         "choices": [
           {
             "id": "a",
@@ -1565,6 +1726,18 @@
         "prompt": "A yellow pedestrian-zone light is flashing while a person is near the crossing. What is the driver's duty?",
         "image": "visuals/guide-crops/pedestrian-yellow-lights.png",
         "image_alt": "Pedestrian crossing sign with yellow lights.",
+        "image_provenance": {
+          "source_page": 26,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-026-pedestrian-crossing-sign-with-yellow-lights",
+          "crop_box": [
+            42,
+            410,
+            130,
+            83
+          ],
+          "sha256": "c15dd074459839a979dc81ba8d568b5482881f3dbfcf8b8b12d4ba67c35a336d"
+        },
         "choices": [
           {
             "id": "a",
@@ -1615,7 +1788,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1630,8 +1803,20 @@
       {
         "variant_id": "traffic.sign-shape-warning.v1",
         "prompt": "What message does a yellow diamond-shaped sign generally provide?",
-        "image": "visuals/guide-crops/warning-diamond.png",
-        "image_alt": "Yellow diamond warning sign.",
+        "image": "visuals/guide-crops/pedestrian-warning-sign.png",
+        "image_alt": "Yellow diamond warning sign showing a pedestrian crossing.",
+        "image_provenance": {
+          "source_page": 36,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-036-pedestrian-crossing-warning-diamond",
+          "crop_box": [
+            30,
+            64,
+            110,
+            110
+          ],
+          "sha256": "9e973d16b8c517d47d1b663c7264aaba37c176b23a73c3346ac277cd5a38311e"
+        },
         "choices": [
           {
             "id": "a",
@@ -1682,7 +1867,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1698,7 +1883,19 @@
         "variant_id": "traffic.sign-shape-construction.v1",
         "prompt": "What does an orange sign identify?",
         "image": "visuals/guide-crops/construction-diamond.png",
-        "image_alt": "Orange diamond construction sign.",
+        "image_alt": "Orange diamond construction warning sign showing road work.",
+        "image_provenance": {
+          "source_page": 39,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-039-people-working-construction-warning-diamond",
+          "crop_box": [
+            344,
+            368,
+            110,
+            110
+          ],
+          "sha256": "18f84dbe28566ef89c4a36eeceff267e7fd3a81de8302d0b3125ea9e3bc00225"
+        },
         "choices": [
           {
             "id": "a",
@@ -1749,7 +1946,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1766,6 +1963,18 @@
         "prompt": "What does a yield sign require?",
         "image": "visuals/guide-crops/yield-sign.png",
         "image_alt": "Red and white yield sign.",
+        "image_provenance": {
+          "source_page": 28,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-028-yield-sign",
+          "crop_box": [
+            315,
+            159,
+            115,
+            96
+          ],
+          "sha256": "de986545beafc5e3bc350fe91c69ddce2401a6af13f815c0b64182951e8a08c3"
+        },
         "choices": [
           {
             "id": "a",
@@ -1795,6 +2004,18 @@
         "prompt": "A driver approaching a yield sign sees pedestrians waiting to cross and traffic moving across the intersection. What must the driver do?",
         "image": "visuals/guide-crops/yield-sign.png",
         "image_alt": "Red and white yield sign.",
+        "image_provenance": {
+          "source_page": 28,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-028-yield-sign",
+          "crop_box": [
+            315,
+            159,
+            115,
+            96
+          ],
+          "sha256": "de986545beafc5e3bc350fe91c69ddce2401a6af13f815c0b64182951e8a08c3"
+        },
         "choices": [
           {
             "id": "a",
@@ -1845,7 +2066,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1862,6 +2083,18 @@
         "prompt": "What action is required at a Do Not Enter sign?",
         "image": "visuals/guide-crops/do-not-enter-sign.png",
         "image_alt": "Red and white do not enter sign.",
+        "image_provenance": {
+          "source_page": 28,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-028-do-not-enter-sign",
+          "crop_box": [
+            315,
+            520,
+            98,
+            95
+          ],
+          "sha256": "d9add1904bd636dd039bd170998faee6eb0c9c747c2b18502c6072da7d63de80"
+        },
         "choices": [
           {
             "id": "a",
@@ -1891,6 +2124,18 @@
         "prompt": "A driver reaches an entrance marked Do Not Enter. Which choice follows the sign?",
         "image": "visuals/guide-crops/do-not-enter-sign.png",
         "image_alt": "Red and white do not enter sign.",
+        "image_provenance": {
+          "source_page": 28,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-028-do-not-enter-sign",
+          "crop_box": [
+            315,
+            520,
+            98,
+            95
+          ],
+          "sha256": "d9add1904bd636dd039bd170998faee6eb0c9c747c2b18502c6072da7d63de80"
+        },
         "choices": [
           {
             "id": "a",
@@ -1941,7 +2186,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -1958,6 +2203,18 @@
         "prompt": "What does a posted speed limit represent?",
         "image": "visuals/guide-crops/speed-limit-signs.png",
         "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+        "image_provenance": {
+          "source_page": 29,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+          "crop_box": [
+            59,
+            760,
+            265,
+            108
+          ],
+          "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+        },
         "choices": [
           {
             "id": "a",
@@ -2008,7 +2265,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2024,7 +2281,19 @@
         "variant_id": "traffic.speed-urban.v1",
         "prompt": "Unless a sign says otherwise, what is the maximum speed on an urban roadway?",
         "image": "visuals/guide-crops/speed-limit-signs.png",
-        "image_alt": "Maximum speed limit signs including 50 kilometres per hour.",
+        "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+        "image_provenance": {
+          "source_page": 29,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+          "crop_box": [
+            59,
+            760,
+            265,
+            108
+          ],
+          "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+        },
         "choices": [
           {
             "id": "a",
@@ -2053,7 +2322,19 @@
         "variant_id": "traffic.speed-urban.v2",
         "prompt": "A driver is on an urban roadway with no posted speed sign. What maximum should be used?",
         "image": "visuals/guide-crops/speed-limit-signs.png",
-        "image_alt": "Maximum speed limit signs including 50 kilometres per hour.",
+        "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+        "image_provenance": {
+          "source_page": 29,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+          "crop_box": [
+            59,
+            760,
+            265,
+            108
+          ],
+          "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+        },
         "choices": [
           {
             "id": "a",
@@ -2104,7 +2385,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2120,7 +2401,19 @@
         "variant_id": "traffic.speed-rural-provincial.v1",
         "prompt": "Unless posted otherwise, what is the maximum speed on a provincial highway outside an urban area?",
         "image": "visuals/guide-crops/speed-limit-signs.png",
-        "image_alt": "Maximum speed limit signs including 100 kilometres per hour.",
+        "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+        "image_provenance": {
+          "source_page": 29,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+          "crop_box": [
+            59,
+            760,
+            265,
+            108
+          ],
+          "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+        },
         "choices": [
           {
             "id": "a",
@@ -2149,7 +2442,19 @@
         "variant_id": "traffic.speed-rural-provincial.v2",
         "prompt": "On a provincial highway outside an urban area, no different speed is posted. What is the maximum?",
         "image": "visuals/guide-crops/speed-limit-signs.png",
-        "image_alt": "Maximum speed limit signs including 100 kilometres per hour.",
+        "image_alt": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+        "image_provenance": {
+          "source_page": 29,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+          "crop_box": [
+            59,
+            760,
+            265,
+            108
+          ],
+          "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+        },
         "choices": [
           {
             "id": "a",
@@ -2200,7 +2505,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2217,6 +2522,18 @@
         "prompt": "What does a reserved-lane sign identify?",
         "image": "visuals/guide-crops/reserved-lane-sign.png",
         "image_alt": "Reserved lane sign with vehicle symbols and hours.",
+        "image_provenance": {
+          "source_page": 30,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-030-taxi-reserved-lane-sign-with-hours",
+          "crop_box": [
+            315,
+            689,
+            100,
+            128
+          ],
+          "sha256": "ca10a6c7c1188bd7c64f57fda36e1b07f22c02ac0f21800f6e07cf3a5c91edf6"
+        },
         "choices": [
           {
             "id": "a",
@@ -2267,7 +2584,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2283,7 +2600,19 @@
         "variant_id": "traffic.sign-red-slash.v1",
         "prompt": "What does a red circle and diagonal bar on a sign mean?",
         "image": "visuals/guide-crops/prohibitive-signs.png",
-        "image_alt": "Prohibitive signs with red circles and diagonal bars.",
+        "image_alt": "No-left-turn sign with a red circle and diagonal bar.",
+        "image_provenance": {
+          "source_page": 31,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-031-no-left-turn-prohibitive-sign",
+          "crop_box": [
+            345,
+            191,
+            96,
+            97
+          ],
+          "sha256": "5fafa1b9f812abcad76e23e3e77f146a66575e9aaf79a51924222fe86ee8feee"
+        },
         "choices": [
           {
             "id": "a",
@@ -2334,7 +2663,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2349,8 +2678,21 @@
       {
         "variant_id": "traffic.school-zone-hours.v1",
         "prompt": "When do the standard school-zone times apply?",
-        "image": "visuals/school-zone-sign.svg",
+        "image": "visuals/guide-crops/school-zone-sign.png",
         "image_alt": "Fluorescent school-area warning sign.",
+        "image_provenance": {
+          "source_page": 27,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-027-fluorescent-school-zone-pentagon",
+          "crop_box": [
+            345,
+            468,
+            95,
+            100
+          ],
+          "processing": "annotation-free redraw of the sign silhouette from the PDF crop",
+          "sha256": "bd683298de6f4cda3a2dc68abaea96034f20c10e04e0c6417a700d73df02fbb8"
+        },
         "choices": [
           {
             "id": "a",
@@ -2401,7 +2743,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2416,8 +2758,21 @@
       {
         "variant_id": "traffic.school-zone-passing.v1",
         "prompt": "What passing rule applies in an active school zone?",
-        "image": "visuals/school-zone-sign.svg",
+        "image": "visuals/guide-crops/school-zone-sign.png",
         "image_alt": "Fluorescent school-area warning sign.",
+        "image_provenance": {
+          "source_page": 27,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-027-fluorescent-school-zone-pentagon",
+          "crop_box": [
+            345,
+            468,
+            95,
+            100
+          ],
+          "processing": "annotation-free redraw of the sign silhouette from the PDF crop",
+          "sha256": "bd683298de6f4cda3a2dc68abaea96034f20c10e04e0c6417a700d73df02fbb8"
+        },
         "choices": [
           {
             "id": "a",
@@ -2468,7 +2823,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2485,6 +2840,18 @@
         "prompt": "What is the standard active period for a playground zone?",
         "image": "visuals/guide-crops/playground-sign.png",
         "image_alt": "Yellow playground area warning sign.",
+        "image_provenance": {
+          "source_page": 34,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-034-playground-warning-diamond",
+          "crop_box": [
+            30,
+            344,
+            138,
+            137
+          ],
+          "sha256": "3ff3960dc21669bd3b4843cd5cfe15766d3389a5559b0c6aaf70e68be4f59035"
+        },
         "choices": [
           {
             "id": "a",
@@ -2535,7 +2902,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2550,8 +2917,20 @@
       {
         "variant_id": "traffic.warning-sign-purpose.v1",
         "prompt": "What is the purpose of a warning sign?",
-        "image": "visuals/guide-crops/warning-diamond.png",
-        "image_alt": "Yellow diamond warning sign.",
+        "image": "visuals/guide-crops/pedestrian-warning-sign.png",
+        "image_alt": "Yellow diamond warning sign showing a pedestrian crossing.",
+        "image_provenance": {
+          "source_page": 36,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-036-pedestrian-crossing-warning-diamond",
+          "crop_box": [
+            30,
+            64,
+            110,
+            110
+          ],
+          "sha256": "9e973d16b8c517d47d1b663c7264aaba37c176b23a73c3346ac277cd5a38311e"
+        },
         "choices": [
           {
             "id": "a",
@@ -2602,7 +2981,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2619,6 +2998,18 @@
         "prompt": "What does a slow-moving-vehicle sign on the back of a vehicle tell you?",
         "image": "visuals/guide-crops/slow-vehicle-sign.png",
         "image_alt": "Slow-moving vehicle warning sign.",
+        "image_provenance": {
+          "source_page": 39,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-039-slow-moving-vehicle-warning-sign",
+          "crop_box": [
+            59,
+            440,
+            124,
+            107
+          ],
+          "sha256": "d4e67c922d267da9630c541b4462d385d626b72b09c666be9ab58187bba76161"
+        },
         "choices": [
           {
             "id": "a",
@@ -2669,7 +3060,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2685,7 +3076,19 @@
         "variant_id": "traffic.construction-speed.v1",
         "prompt": "When must a construction-zone speed limit be obeyed?",
         "image": "visuals/guide-crops/construction-diamond.png",
-        "image_alt": "Orange diamond construction sign.",
+        "image_alt": "Orange diamond construction warning sign showing road work.",
+        "image_provenance": {
+          "source_page": 39,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-039-people-working-construction-warning-diamond",
+          "crop_box": [
+            344,
+            368,
+            110,
+            110
+          ],
+          "sha256": "18f84dbe28566ef89c4a36eeceff267e7fd3a81de8302d0b3125ea9e3bc00225"
+        },
         "choices": [
           {
             "id": "a",
@@ -2736,7 +3139,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2752,7 +3155,19 @@
         "variant_id": "traffic.construction-flagger.v1",
         "prompt": "What should a driver do when directed by a construction flag person?",
         "image": "visuals/guide-crops/flag-person-signs.png",
-        "image_alt": "Orange construction warning signs showing a flag person and road work.",
+        "image_alt": "Orange diamond warning sign showing a flag person.",
+        "image_provenance": {
+          "source_page": 39,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-039-flag-person-construction-warning-diamond",
+          "crop_box": [
+            493,
+            368,
+            110,
+            110
+          ],
+          "sha256": "49d44e115b2e8472de47b25ab5112b0d31b975a86eab314eabba51ee03c2d585"
+        },
         "choices": [
           {
             "id": "a",
@@ -2803,7 +3218,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2819,7 +3234,19 @@
         "variant_id": "traffic.yellow-opposing.v1",
         "prompt": "What do yellow lane markings separate?",
         "image": "visuals/guide-crops/broken-yellow-lines.png",
-        "image_alt": "Yellow centre-line pavement marking separating opposing directions.",
+        "image_alt": "Yellow centre-line pavement markings including broken lines.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-broken-yellow-centre-line-diagram",
+          "crop_box": [
+            315,
+            289,
+            270,
+            64
+          ],
+          "sha256": "d609c9c066444bffea40202c2d8c3858d48b5a9f3678270eac4321767fe37a28"
+        },
         "choices": [
           {
             "id": "a",
@@ -2870,7 +3297,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2887,6 +3314,18 @@
         "prompt": "What does a solid yellow line generally indicate outside the urban exception?",
         "image": "visuals/guide-crops/solid-yellow-lines.png",
         "image_alt": "Solid yellow centre-line pavement marking.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-solid-yellow-centre-line-diagram",
+          "crop_box": [
+            315,
+            129,
+            270,
+            64
+          ],
+          "sha256": "5ddd728adae059b4847e0cb209b07cae318747a24aa89e0d4dd71f5db1e24ad6"
+        },
         "choices": [
           {
             "id": "a",
@@ -2916,6 +3355,18 @@
         "prompt": "On a two-way road outside the stated urban exception, the centre line is double solid yellow. What may the driver do?",
         "image": "visuals/guide-crops/solid-yellow-lines.png",
         "image_alt": "Solid yellow centre-line pavement marking.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-solid-yellow-centre-line-diagram",
+          "crop_box": [
+            315,
+            129,
+            270,
+            64
+          ],
+          "sha256": "5ddd728adae059b4847e0cb209b07cae318747a24aa89e0d4dd71f5db1e24ad6"
+        },
         "choices": [
           {
             "id": "a",
@@ -2966,7 +3417,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -2982,7 +3433,19 @@
         "variant_id": "traffic.broken-yellow.v1",
         "prompt": "What does a broken yellow centre line permit?",
         "image": "visuals/guide-crops/broken-yellow-lines.png",
-        "image_alt": "Broken yellow centre-line pavement marking.",
+        "image_alt": "Yellow centre-line pavement markings including broken lines.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-broken-yellow-centre-line-diagram",
+          "crop_box": [
+            315,
+            289,
+            270,
+            64
+          ],
+          "sha256": "d609c9c066444bffea40202c2d8c3858d48b5a9f3678270eac4321767fe37a28"
+        },
         "choices": [
           {
             "id": "a",
@@ -3011,7 +3474,19 @@
         "variant_id": "traffic.broken-yellow.v2",
         "prompt": "A clear view and a broken yellow centre line are present. When is a pass allowed?",
         "image": "visuals/guide-crops/broken-yellow-lines.png",
-        "image_alt": "Broken yellow centre-line pavement marking.",
+        "image_alt": "Yellow centre-line pavement markings including broken lines.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-broken-yellow-centre-line-diagram",
+          "crop_box": [
+            315,
+            289,
+            270,
+            64
+          ],
+          "sha256": "d609c9c066444bffea40202c2d8c3858d48b5a9f3678270eac4321767fe37a28"
+        },
         "choices": [
           {
             "id": "a",
@@ -3062,7 +3537,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3079,6 +3554,18 @@
         "prompt": "A vehicle is beside the broken yellow line in a mixed pair. What does that indicate?",
         "image": "visuals/guide-crops/mixed-yellow-lines.png",
         "image_alt": "Mixed solid and broken yellow centre-line pavement marking.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-solid-and-broken-yellow-line-diagram",
+          "crop_box": [
+            315,
+            445,
+            270,
+            64
+          ],
+          "sha256": "89a7dad75bbf996f1c7fb3cc4bf9ce40933af1388ac68c9057e91b8aec347b10"
+        },
         "choices": [
           {
             "id": "a",
@@ -3108,6 +3595,18 @@
         "prompt": "A driver has the broken line on their side of a solid-and-broken yellow pair. What does the marking permit?",
         "image": "visuals/guide-crops/mixed-yellow-lines.png",
         "image_alt": "Mixed solid and broken yellow centre-line pavement marking.",
+        "image_provenance": {
+          "source_page": 40,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-040-solid-and-broken-yellow-line-diagram",
+          "crop_box": [
+            315,
+            445,
+            270,
+            64
+          ],
+          "sha256": "89a7dad75bbf996f1c7fb3cc4bf9ce40933af1388ac68c9057e91b8aec347b10"
+        },
         "choices": [
           {
             "id": "a",
@@ -3158,7 +3657,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3173,8 +3672,20 @@
       {
         "variant_id": "traffic.white-same-direction.v1",
         "prompt": "What do white lane markings indicate?",
-        "image": "visuals/guide-crops/solid-white-lines.png",
+        "image": "visuals/guide-crops/white-same-direction.png",
         "image_alt": "White lane markings separating traffic travelling in the same direction.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-white-lanes-same-direction-diagram",
+          "crop_box": [
+            60,
+            137,
+            270,
+            66
+          ],
+          "sha256": "efb88163ba6f8650fa3351126bfd3ddab3f3c61628fecbb187705a092596f252"
+        },
         "choices": [
           {
             "id": "a",
@@ -3225,7 +3736,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3242,6 +3753,18 @@
         "prompt": "What does a solid white lane line indicate?",
         "image": "visuals/guide-crops/solid-white-lines.png",
         "image_alt": "Solid white lane marking.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-solid-white-line-diagram",
+          "crop_box": [
+            60,
+            232,
+            270,
+            66
+          ],
+          "sha256": "d12cd73a66dc99840f9fdef815270565cffb2800d5caace27e73ed6a62a9d21a"
+        },
         "choices": [
           {
             "id": "a",
@@ -3271,6 +3794,18 @@
         "prompt": "Two lanes in the same direction are separated by a solid white line. What should a driver do before the line ends?",
         "image": "visuals/guide-crops/solid-white-lines.png",
         "image_alt": "Solid white lane marking.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-solid-white-line-diagram",
+          "crop_box": [
+            60,
+            232,
+            270,
+            66
+          ],
+          "sha256": "d12cd73a66dc99840f9fdef815270565cffb2800d5caace27e73ed6a62a9d21a"
+        },
         "choices": [
           {
             "id": "a",
@@ -3321,7 +3856,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3338,6 +3873,18 @@
         "prompt": "What does a broken white line permit?",
         "image": "visuals/guide-crops/broken-white-lines.png",
         "image_alt": "Broken white lane marking.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-broken-white-line-diagram",
+          "crop_box": [
+            60,
+            352,
+            270,
+            66
+          ],
+          "sha256": "d6db48690914262f6b8a3cb960a5b638cd0bbfd67e9ef67849a22aef3b6beb09"
+        },
         "choices": [
           {
             "id": "a",
@@ -3388,7 +3935,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3405,6 +3952,18 @@
         "prompt": "What does a diamond marking on the pavement indicate?",
         "image": "visuals/guide-crops/diamond-reserved-lane.png",
         "image_alt": "Diamond pavement marking for a reserved lane.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-reserved-lane-diamond-pavement-marking",
+          "crop_box": [
+            345,
+            522,
+            100,
+            135
+          ],
+          "sha256": "31b404e698267a7d06ac4b83730e1f1c9351f6a0b5b530728417939763cd3f04"
+        },
         "choices": [
           {
             "id": "a",
@@ -3455,7 +4014,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3472,6 +4031,18 @@
         "prompt": "Who may use a two-way left-turn lane?",
         "image": "visuals/guide-crops/two-way-left-turn-lane.png",
         "image_alt": "Two-way left-turn lane pavement marking.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-two-way-left-turn-lane-diagram",
+          "crop_box": [
+            345,
+            50,
+            270,
+            235
+          ],
+          "sha256": "ef277d5da33de12437cf6b98e9ec8462ba4adf47b72d56a5f1bb08cfd1c126ad"
+        },
         "choices": [
           {
             "id": "a",
@@ -3501,6 +4072,18 @@
         "prompt": "A centre lane is marked as a two-way left-turn lane. Which movement belongs there?",
         "image": "visuals/guide-crops/two-way-left-turn-lane.png",
         "image_alt": "Two-way left-turn lane pavement marking.",
+        "image_provenance": {
+          "source_page": 41,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-041-two-way-left-turn-lane-diagram",
+          "crop_box": [
+            345,
+            50,
+            270,
+            235
+          ],
+          "sha256": "ef277d5da33de12437cf6b98e9ec8462ba4adf47b72d56a5f1bb08cfd1c126ad"
+        },
         "choices": [
           {
             "id": "a",
@@ -3551,7 +4134,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3568,6 +4151,18 @@
         "prompt": "When may a motorist enter a bicycle lane?",
         "image": "visuals/guide-crops/bicycle-lane.png",
         "image_alt": "Bicycle lane pavement markings.",
+        "image_provenance": {
+          "source_page": 42,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-042-bicycle-lane-pavement-symbol",
+          "crop_box": [
+            30,
+            520,
+            130,
+            125
+          ],
+          "sha256": "4f7d886cad1a2341f170a8726951a21e3cf37156ba5068ecfde329a24c45503d"
+        },
         "choices": [
           {
             "id": "a",
@@ -3597,6 +4192,18 @@
         "prompt": "A motorist must cross a bicycle lane to reach a parking area. When may the motorist use that lane?",
         "image": "visuals/guide-crops/bicycle-lane.png",
         "image_alt": "Bicycle lane pavement markings.",
+        "image_provenance": {
+          "source_page": 42,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-042-bicycle-lane-pavement-symbol",
+          "crop_box": [
+            30,
+            520,
+            130,
+            125
+          ],
+          "sha256": "4f7d886cad1a2341f170a8726951a21e3cf37156ba5068ecfde329a24c45503d"
+        },
         "choices": [
           {
             "id": "a",
@@ -3647,7 +4254,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3664,6 +4271,18 @@
         "prompt": "What is prohibited on a painted island?",
         "image": "visuals/guide-crops/painted-island.png",
         "image_alt": "Painted island pavement marking.",
+        "image_provenance": {
+          "source_page": 42,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-042-painted-island-marking",
+          "crop_box": [
+            315,
+            816,
+            270,
+            73
+          ],
+          "sha256": "cd85997803949f6a6e33780008b15432056c443fadd8890eefb8bea9c8874d17"
+        },
         "choices": [
           {
             "id": "a",
@@ -3714,7 +4333,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3730,7 +4349,19 @@
         "variant_id": "traffic.railway-x-marking.v1",
         "prompt": "What does an X marking on a rural highway indicate?",
         "image": "visuals/guide-crops/railway-x-marking.png",
-        "image_alt": "X marking and railway crossing warning.",
+        "image_alt": "White X roadway marking approaching a railway crossing.",
+        "image_provenance": {
+          "source_page": 42,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-042-railway-crossing-x-roadway-marking",
+          "crop_box": [
+            315,
+            432,
+            195,
+            222
+          ],
+          "sha256": "ed80e8e31e0b513e4088b9f85b5b866191ccff5b436457a304b67970a4cd138e"
+        },
         "choices": [
           {
             "id": "a",
@@ -3781,7 +4412,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3796,8 +4427,20 @@
       {
         "variant_id": "traffic.crosswalk-lines.v1",
         "prompt": "What do crosswalk lines mark?",
-        "image": "visuals/guide-crops/crosswalk-stop-line.png",
-        "image_alt": "Crosswalk and stop-line road markings.",
+        "image": "visuals/guide-crops/crosswalk-lines.png",
+        "image_alt": "Roadway marking showing a pedestrian crosswalk.",
+        "image_provenance": {
+          "source_page": 43,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-043-crosswalk-lines-roadway-diagram",
+          "crop_box": [
+            200,
+            400,
+            78,
+            55
+          ],
+          "sha256": "3c33f588db9e233f20ea90608c63cd1cdcf3ce56e4c906e0738ccc5dc0240a61"
+        },
         "choices": [
           {
             "id": "a",
@@ -3848,7 +4491,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3863,8 +4506,21 @@
       {
         "variant_id": "traffic.stop-line.v1",
         "prompt": "What is the purpose of a stop line?",
-        "image": "visuals/guide-crops/crosswalk-stop-line.png",
-        "image_alt": "Crosswalk and stop-line road markings.",
+        "image": "visuals/guide-crops/stop-line.png",
+        "image_alt": "Roadway marking showing where vehicles stop.",
+        "image_provenance": {
+          "source_page": 43,
+          "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+          "crop_identity": "pdf-page-043-stop-line-roadway-diagram",
+          "crop_box": [
+            100,
+            400,
+            35,
+            55
+          ],
+          "processing": "annotation-free line-only redraw over a PDF road crop",
+          "sha256": "535adb2c77fecac351d43151d734ec2918a5846b66680bcbeaeb1489eeda29b7"
+        },
         "choices": [
           {
             "id": "a",
@@ -3915,7 +4571,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3932,6 +4588,7 @@
         "prompt": "What is the purpose of a walk-around check before driving?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -3982,7 +4639,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -3999,6 +4656,7 @@
         "prompt": "What steering-wheel hand position is recommended?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4049,7 +4707,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4066,6 +4724,7 @@
         "prompt": "How should an adjustable head restraint be positioned?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4116,7 +4775,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4133,6 +4792,7 @@
         "prompt": "How should the lap belt fit?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4183,7 +4843,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4200,6 +4860,7 @@
         "prompt": "Why is a shoulder check needed before changing lanes?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4250,7 +4911,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4267,6 +4928,7 @@
         "prompt": "Which manoeuvre requires a signal light?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4296,6 +4958,7 @@
         "prompt": "A driver is changing lanes. What should happen before the move?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4346,7 +5009,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4363,6 +5026,7 @@
         "prompt": "What is threshold braking?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4413,7 +5077,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4430,6 +5094,7 @@
         "prompt": "How fast should a driver reverse?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4480,7 +5145,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4497,6 +5162,7 @@
         "prompt": "Which reverse movement is illegal?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4547,7 +5213,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4564,6 +5230,7 @@
         "prompt": "How close must a parallel-parked vehicle be to the curb?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4593,6 +5260,7 @@
         "prompt": "After parallel parking, a vehicle's wheels are measured 55 centimetres from the curb. What correction is required?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4643,7 +5311,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4660,6 +5328,7 @@
         "prompt": "Which way should the front wheels point when parked uphill beside a curb?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4689,6 +5358,7 @@
         "prompt": "A vehicle is parked facing uphill beside a curb. Where should the front wheels be turned?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4739,7 +5409,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4756,6 +5426,7 @@
         "prompt": "Which way should the front wheels point when parked downhill?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4806,7 +5477,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4823,6 +5494,7 @@
         "prompt": "How far from a fire hydrant must a vehicle park?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4852,6 +5524,7 @@
         "prompt": "An open parking space is three metres from a fire hydrant. What should the driver conclude?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4902,7 +5575,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -4919,6 +5592,7 @@
         "prompt": "Where should a vehicle stop when a stop line is marked?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4948,6 +5622,7 @@
         "prompt": "At a stop sign, the marked line comes before the crosswalk. Where must the complete stop occur?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -4998,7 +5673,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5015,6 +5690,7 @@
         "prompt": "What should a driver do when approaching a yield sign?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5044,6 +5720,7 @@
         "prompt": "A yield sign is ahead and the gap in traffic is closing. What should the driver do?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5094,7 +5771,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5111,6 +5788,7 @@
         "prompt": "At an uncontrolled intersection, which vehicle has priority when vehicles arrive together?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5140,6 +5818,7 @@
         "prompt": "Two vehicles arrive at an uncontrolled intersection at the same time. Who yields?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5190,7 +5869,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5207,6 +5886,7 @@
         "prompt": "Traffic is backed up beyond an intersection. What should the driver do?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5236,6 +5916,7 @@
         "prompt": "A green light is showing, but traffic leaves no room on the far side of the intersection. What is the safe choice?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5286,7 +5967,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5303,6 +5984,7 @@
         "prompt": "When leaving a driveway, what must the driver do before entering the main street?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5332,6 +6014,7 @@
         "prompt": "A driver is leaving an alley for a public street. Which action is required?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5382,7 +6065,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5399,6 +6082,7 @@
         "prompt": "Why should a driver avoid passing a stopped vehicle at an intersection?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5449,7 +6133,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5466,6 +6150,7 @@
         "prompt": "Which direction does traffic circulate in a roundabout?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5516,7 +6201,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5533,6 +6218,7 @@
         "prompt": "Who has priority when a vehicle enters a roundabout?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5562,6 +6248,7 @@
         "prompt": "A vehicle is waiting to enter a roundabout while another vehicle is circulating. Which vehicle must yield?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5612,7 +6299,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5629,6 +6316,7 @@
         "prompt": "When should a driver signal to leave a roundabout at a later exit?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5679,7 +6367,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5696,6 +6384,7 @@
         "prompt": "How far before an intersection should a driver be in the proper turning lane?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5725,6 +6414,7 @@
         "prompt": "A driver intends to turn at the next intersection. Where should the vehicle be positioned before reaching it?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5775,7 +6465,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5792,6 +6482,7 @@
         "prompt": "What must a driver do before turning right across a crosswalk?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5821,6 +6512,7 @@
         "prompt": "A pedestrian is still crossing the crosswalk as a driver prepares to turn right. What must happen?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5871,7 +6563,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5888,6 +6580,7 @@
         "prompt": "When turning left, which road users must the driver yield to?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5917,6 +6610,7 @@
         "prompt": "A driver has a green signal but wants to turn left while oncoming traffic and a pedestrian cross to the left. Who has priority?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -5967,7 +6661,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -5984,6 +6678,7 @@
         "prompt": "When should a driver enter a two-way left-turn lane?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6034,7 +6729,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6051,6 +6746,7 @@
         "prompt": "When may a driver make a U-turn at a signal-controlled intersection?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6101,7 +6797,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6118,6 +6814,7 @@
         "prompt": "Why is a U-turn unsafe near a rural hill crest?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6168,7 +6865,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6185,6 +6882,7 @@
         "prompt": "What check is needed in addition to mirrors before changing lanes?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6235,7 +6933,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6252,6 +6950,7 @@
         "prompt": "Which lane should slower traffic generally use on a multi-lane highway?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6302,7 +7001,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6319,6 +7018,7 @@
         "prompt": "When is passing prohibited by a centre-line marking?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6369,7 +7069,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6386,6 +7086,7 @@
         "prompt": "What speed rule applies while passing?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6415,6 +7116,7 @@
         "prompt": "A driver is overtaking a slower vehicle in a passing zone. Which speed remains legal?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6465,7 +7167,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6482,6 +7184,7 @@
         "prompt": "What is the emergency stopping lane for?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6532,7 +7235,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6549,6 +7252,7 @@
         "prompt": "Who is responsible for creating a safe merge?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6578,6 +7282,7 @@
         "prompt": "During a highway merge, the entering driver and the drivers already on the highway must coordinate. Why?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6628,7 +7333,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6645,6 +7350,7 @@
         "prompt": "What speed should a driver target in an acceleration lane?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6674,6 +7380,7 @@
         "prompt": "A driver is using an acceleration lane to join faster traffic. What should the driver generally do?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6724,7 +7431,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6741,6 +7448,7 @@
         "prompt": "A driver misses an exit. What is the safe response?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6770,6 +7478,7 @@
         "prompt": "A driver realizes too late that the highway exit has been missed. What should happen next?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6820,7 +7529,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6837,6 +7546,7 @@
         "prompt": "Why should a driver avoid passing near the top of a hill?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6866,6 +7576,7 @@
         "prompt": "On a two-lane highway, the crest ahead blocks the driver's view. Why is passing unsafe?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6916,7 +7627,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -6933,6 +7644,7 @@
         "prompt": "How should a driver brake in an emergency with ABS?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -6983,7 +7695,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7000,6 +7712,7 @@
         "prompt": "What is the first response to a skid?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7050,7 +7763,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7067,6 +7780,7 @@
         "prompt": "What should a driver do during a power skid?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7117,7 +7831,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7134,6 +7848,7 @@
         "prompt": "What should a driver do after the vehicle leaves the paved roadway?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7184,7 +7899,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7201,6 +7916,7 @@
         "prompt": "Where should a driver avoid stopping during a breakdown?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7251,7 +7967,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7268,6 +7984,7 @@
         "prompt": "What should a driver avoid doing immediately after a tire goes flat?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7318,7 +8035,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7335,6 +8052,7 @@
         "prompt": "When must headlights be turned on under the guide's visibility rule?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7385,7 +8103,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7402,6 +8120,7 @@
         "prompt": "What should a driver do during hydroplaning?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7452,7 +8171,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7469,6 +8188,7 @@
         "prompt": "What should a driver do when a siren-sounding emergency vehicle approaches?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7519,7 +8239,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7536,6 +8256,7 @@
         "prompt": "What speed applies when passing a stopped emergency vehicle with flashing lights?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7565,6 +8286,7 @@
         "prompt": "A tow truck with flashing lights is stopped on a road posted at 80 km/h. At what maximum speed should it be passed?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7615,7 +8337,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7632,6 +8354,7 @@
         "prompt": "How far ahead should a driver scan in an urban area?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7682,7 +8405,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7699,6 +8422,7 @@
         "prompt": "What following distance is recommended in normal conditions?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7749,7 +8473,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7766,6 +8490,7 @@
         "prompt": "What following distance is recommended for large vehicles such as motor homes?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7816,7 +8541,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7833,6 +8558,7 @@
         "prompt": "Which practice is prohibited by the guide's distraction advice?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7883,7 +8609,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7900,6 +8626,7 @@
         "prompt": "Which child must use a child safety seat under this rule?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -7950,7 +8677,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -7967,6 +8694,7 @@
         "prompt": "What is the next restraint step for a child over 18 kilograms?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8017,7 +8745,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8034,6 +8762,7 @@
         "prompt": "What should a driver do at a yellow flashing pedestrian-activated light?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8084,7 +8813,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8101,6 +8830,7 @@
         "prompt": "What must a driver do when a pedestrian enters a crosswalk?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8151,7 +8881,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8168,6 +8898,7 @@
         "prompt": "Who must wear an approved bicycle helmet under this rule?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8218,7 +8949,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8235,6 +8966,7 @@
         "prompt": "How is a ridden bicycle treated under the guide?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8285,7 +9017,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8302,6 +9034,7 @@
         "prompt": "How should a driver position around a motorcycle?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8352,7 +9085,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8369,6 +9102,7 @@
         "prompt": "What does it mean if a driver cannot see both side mirrors of a large vehicle ahead?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8419,7 +9153,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8436,6 +9170,7 @@
         "prompt": "On an undivided two-lane highway, who must stop for a school bus with red lights and the stop arm extended?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8486,7 +9221,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8503,6 +9238,7 @@
         "prompt": "How far from a stopped school bus should a driver stop?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8553,7 +9289,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8570,6 +9306,7 @@
         "prompt": "What is the driver's duty at a railway crossing?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8620,7 +9357,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8637,6 +9374,7 @@
         "prompt": "How far back must the nearest vehicle stop when railway lights and bells activate?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8687,7 +9425,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8704,6 +9442,7 @@
         "prompt": "What insurance is required for a motor vehicle?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8754,7 +9493,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8771,6 +9510,7 @@
         "prompt": "Which document must a driver have in possession while driving?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8821,7 +9561,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8838,6 +9578,7 @@
         "prompt": "What marking is required for a load extending 1.5 metres beyond the rear in daylight?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8888,7 +9629,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8905,6 +9646,7 @@
         "prompt": "What quiet-hour restriction is listed for residential areas?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -8955,7 +9697,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -8972,6 +9714,7 @@
         "prompt": "What must be carried when towing a trailer?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",
@@ -9022,7 +9765,7 @@
     ],
     "verification": {
       "method": "independent_deterministic_review",
-      "reviewed_at": "2026-08-12T03:17:27.985430+00:00",
+      "reviewed_at": "2026-08-16T21:50:47.870551+00:00",
       "review_batch": "initial-bank-v1",
       "reviewer": "codex-independent-content-pass",
       "verdict": "pass",
@@ -9039,6 +9782,7 @@
         "prompt": "How should safety chains be arranged on a ball-and-socket hitch?",
         "image": null,
         "image_alt": null,
+        "image_provenance": null,
         "choices": [
           {
             "id": "a",

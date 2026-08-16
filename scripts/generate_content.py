@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FACTS_PATH = ROOT / "data" / "facts.jsonl"
 DRAFT_PATH = ROOT / "data" / "questions-draft.json"
+VISUAL_PROVENANCE_PATH = ROOT / "data" / "visual-provenance.json"
 
 # The source ledger intentionally contains more candidates than the compact
 # launch bank. These are the lower-priority duplicates/edge cases omitted from
@@ -60,9 +61,9 @@ CONCEPTS: list[dict] = []
 # in sources/rendered-pages. Keeping the mapping explicit makes the visual
 # coverage auditable without introducing an image-management layer.
 VISUALS: dict[str, tuple[str, str]] = {
-    "traffic.signals.solid-red": ("visuals/solid-red-light.svg", "Traffic signal showing a solid red light."),
-    "traffic.signals.right-on-red": ("visuals/solid-red-light.svg", "Traffic signal showing a solid red light."),
-    "traffic.signals.solid-yellow": ("visuals/solid-yellow-light.svg", "Traffic signal showing a solid yellow light."),
+    "traffic.signals.solid-red": ("visuals/guide-crops/solid-red-light.png", "Traffic signal showing a solid red light."),
+    "traffic.signals.right-on-red": ("visuals/guide-crops/solid-red-light.png", "Traffic signal showing a solid red light."),
+    "traffic.signals.solid-yellow": ("visuals/guide-crops/solid-yellow-light.png", "Traffic signal showing a solid yellow light."),
     "traffic.signals.flashing-yellow": ("visuals/guide-crops/flashing-yellow-light.png", "Traffic signal showing a flashing yellow light."),
     "traffic.signals.flashing-red": ("visuals/guide-crops/flashing-red-light.png", "Traffic signal showing a flashing red light."),
     "traffic.signals.green-arrow-red": ("visuals/guide-crops/green-arrow-red-light.png", "Traffic signal showing a green arrow with a red light."),
@@ -70,37 +71,47 @@ VISUALS: dict[str, tuple[str, str]] = {
     "traffic.lane.red-x": ("visuals/guide-crops/red-lane-x.png", "Red X lane-control signal."),
     "traffic.lane.green-arrow": ("visuals/guide-crops/green-lane-arrow.png", "Downward green lane-control arrow."),
     "traffic.yellow-flashing-zone": ("visuals/guide-crops/pedestrian-yellow-lights.png", "Pedestrian crossing sign with yellow lights."),
-    "traffic.sign-shape-warning": ("visuals/guide-crops/warning-diamond.png", "Yellow diamond warning sign."),
-    "traffic.sign-shape-construction": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction sign."),
+    "traffic.sign-shape-warning": ("visuals/guide-crops/pedestrian-warning-sign.png", "Yellow diamond warning sign showing a pedestrian crossing."),
+    "traffic.sign-shape-construction": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction warning sign showing road work."),
     "traffic.sign-yield": ("visuals/guide-crops/yield-sign.png", "Red and white yield sign."),
     "traffic.sign-do-not-enter": ("visuals/guide-crops/do-not-enter-sign.png", "Red and white do not enter sign."),
     "traffic.speed-maximum": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour."),
-    "traffic.speed-urban": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs including 50 kilometres per hour."),
-    "traffic.speed-rural-provincial": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs including 100 kilometres per hour."),
+    "traffic.speed-urban": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour."),
+    "traffic.speed-rural-provincial": ("visuals/guide-crops/speed-limit-signs.png", "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour."),
     "traffic.sign-reserved-lane": ("visuals/guide-crops/reserved-lane-sign.png", "Reserved lane sign with vehicle symbols and hours."),
-    "traffic.sign-red-slash": ("visuals/guide-crops/prohibitive-signs.png", "Prohibitive signs with red circles and diagonal bars."),
-    "traffic.school-zone-hours": ("visuals/school-zone-sign.svg", "Fluorescent school-area warning sign."),
-    "traffic.school-zone-passing": ("visuals/school-zone-sign.svg", "Fluorescent school-area warning sign."),
+    "traffic.sign-red-slash": ("visuals/guide-crops/prohibitive-signs.png", "No-left-turn sign with a red circle and diagonal bar."),
+    "traffic.school-zone-hours": ("visuals/guide-crops/school-zone-sign.png", "Fluorescent school-area warning sign."),
+    "traffic.school-zone-passing": ("visuals/guide-crops/school-zone-sign.png", "Fluorescent school-area warning sign."),
     "traffic.playground-zone-hours": ("visuals/guide-crops/playground-sign.png", "Yellow playground area warning sign."),
-    "traffic.warning-sign-purpose": ("visuals/guide-crops/warning-diamond.png", "Yellow diamond warning sign."),
+    "traffic.warning-sign-purpose": ("visuals/guide-crops/pedestrian-warning-sign.png", "Yellow diamond warning sign showing a pedestrian crossing."),
     "traffic.sign-slow-vehicle": ("visuals/guide-crops/slow-vehicle-sign.png", "Slow-moving vehicle warning sign."),
-    "traffic.construction-speed": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction sign."),
-    "traffic.construction-flagger": ("visuals/guide-crops/flag-person-signs.png", "Orange construction warning signs showing a flag person and road work."),
-    "traffic.yellow-opposing": ("visuals/guide-crops/broken-yellow-lines.png", "Yellow centre-line pavement marking separating opposing directions."),
+    "traffic.construction-speed": ("visuals/guide-crops/construction-diamond.png", "Orange diamond construction warning sign showing road work."),
+    "traffic.construction-flagger": ("visuals/guide-crops/flag-person-signs.png", "Orange diamond warning sign showing a flag person."),
+    "traffic.yellow-opposing": ("visuals/guide-crops/broken-yellow-lines.png", "Yellow centre-line pavement markings including broken lines."),
     "traffic.solid-yellow": ("visuals/guide-crops/solid-yellow-lines.png", "Solid yellow centre-line pavement marking."),
-    "traffic.broken-yellow": ("visuals/guide-crops/broken-yellow-lines.png", "Broken yellow centre-line pavement marking."),
+    "traffic.broken-yellow": ("visuals/guide-crops/broken-yellow-lines.png", "Yellow centre-line pavement markings including broken lines."),
     "traffic.mixed-yellow-lines": ("visuals/guide-crops/mixed-yellow-lines.png", "Mixed solid and broken yellow centre-line pavement marking."),
-    "traffic.white-same-direction": ("visuals/guide-crops/solid-white-lines.png", "White lane markings separating traffic travelling in the same direction."),
+    "traffic.white-same-direction": ("visuals/guide-crops/white-same-direction.png", "White lane markings separating traffic travelling in the same direction."),
     "traffic.solid-white": ("visuals/guide-crops/solid-white-lines.png", "Solid white lane marking."),
     "traffic.broken-white": ("visuals/guide-crops/broken-white-lines.png", "Broken white lane marking."),
     "traffic.diamond-reserved": ("visuals/guide-crops/diamond-reserved-lane.png", "Diamond pavement marking for a reserved lane."),
     "traffic.two-way-left-lane": ("visuals/guide-crops/two-way-left-turn-lane.png", "Two-way left-turn lane pavement marking."),
     "traffic.bicycle-lane": ("visuals/guide-crops/bicycle-lane.png", "Bicycle lane pavement markings."),
     "traffic.painted-island": ("visuals/guide-crops/painted-island.png", "Painted island pavement marking."),
-    "traffic.railway-x-marking": ("visuals/guide-crops/railway-x-marking.png", "X marking and railway crossing warning."),
-    "traffic.crosswalk-lines": ("visuals/guide-crops/crosswalk-stop-line.png", "Crosswalk and stop-line road markings."),
-    "traffic.stop-line": ("visuals/guide-crops/crosswalk-stop-line.png", "Crosswalk and stop-line road markings."),
+    "traffic.railway-x-marking": ("visuals/guide-crops/railway-x-marking.png", "White X roadway marking approaching a railway crossing."),
+    "traffic.crosswalk-lines": ("visuals/guide-crops/crosswalk-lines.png", "Roadway marking showing a pedestrian crosswalk."),
+    "traffic.stop-line": ("visuals/guide-crops/stop-line.png", "Roadway marking showing where vehicles stop."),
 }
+
+
+def load_visual_provenance() -> dict[str, dict]:
+    if not VISUAL_PROVENANCE_PATH.is_file():
+        return {}
+    payload = json.loads(VISUAL_PROVENANCE_PATH.read_text(encoding="utf-8"))
+    return payload.get("assets", {})
+
+
+VISUAL_PROVENANCE = load_visual_provenance()
 
 
 def wrong(text: str, reason: str | None = None) -> dict:
@@ -343,6 +354,7 @@ def make_question(concept: dict, variant: dict) -> dict:
         "prompt": variant["prompt"],
         "image": concept.get("image"),
         "image_alt": concept.get("image_alt"),
+        "image_provenance": dict(VISUAL_PROVENANCE.get(concept.get("image"), {})) if concept.get("image") else None,
         "choices": choices,
         "correct_choice_id": "a",
     }

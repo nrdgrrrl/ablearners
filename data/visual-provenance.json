@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "source": {
+    "kind": "official-pdf",
+    "path": "sources/alberta-drivers-guide-2026.pdf",
+    "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+    "sha256": "44674c9522de5fc61adb3a37a45b9cad549ebb941dd526b275b226fbc4b4d7d9",
+    "render_dpi": 120
+  },
+  "alt_texts": {
+    "visuals/guide-crops/solid-red-light.png": "Traffic signal showing a solid red light.",
+    "visuals/guide-crops/solid-yellow-light.png": "Traffic signal showing a solid yellow light.",
+    "visuals/guide-crops/flashing-yellow-light.png": "Traffic signal showing a flashing yellow light.",
+    "visuals/guide-crops/flashing-red-light.png": "Traffic signal showing a flashing red light.",
+    "visuals/guide-crops/green-arrow-red-light.png": "Traffic signal showing a green arrow with a red light.",
+    "visuals/guide-crops/flashing-green-light.png": "Traffic signal showing a flashing green light.",
+    "visuals/guide-crops/red-lane-x.png": "Red X lane-control signal.",
+    "visuals/guide-crops/green-lane-arrow.png": "Downward green lane-control arrow.",
+    "visuals/guide-crops/pedestrian-yellow-lights.png": "Pedestrian crossing sign with yellow lights.",
+    "visuals/guide-crops/pedestrian-warning-sign.png": "Yellow diamond warning sign showing a pedestrian crossing.",
+    "visuals/guide-crops/school-zone-sign.png": "Fluorescent school-area warning sign.",
+    "visuals/guide-crops/construction-diamond.png": "Orange diamond construction warning sign showing road work.",
+    "visuals/guide-crops/yield-sign.png": "Red and white yield sign.",
+    "visuals/guide-crops/do-not-enter-sign.png": "Red and white do not enter sign.",
+    "visuals/guide-crops/speed-limit-signs.png": "Maximum speed limit signs showing 100, 80, and 50 kilometres per hour.",
+    "visuals/guide-crops/reserved-lane-sign.png": "Reserved lane sign with vehicle symbols and hours.",
+    "visuals/guide-crops/prohibitive-signs.png": "No-left-turn sign with a red circle and diagonal bar.",
+    "visuals/guide-crops/playground-sign.png": "Yellow playground area warning sign.",
+    "visuals/guide-crops/slow-vehicle-sign.png": "Slow-moving vehicle warning sign.",
+    "visuals/guide-crops/flag-person-signs.png": "Orange diamond warning sign showing a flag person.",
+    "visuals/guide-crops/broken-yellow-lines.png": "Yellow centre-line pavement markings including broken lines.",
+    "visuals/guide-crops/solid-yellow-lines.png": "Solid yellow centre-line pavement marking.",
+    "visuals/guide-crops/mixed-yellow-lines.png": "Mixed solid and broken yellow centre-line pavement marking.",
+    "visuals/guide-crops/white-same-direction.png": "White lane markings separating traffic travelling in the same direction.",
+    "visuals/guide-crops/solid-white-lines.png": "Solid white lane marking.",
+    "visuals/guide-crops/broken-white-lines.png": "Broken white lane marking.",
+    "visuals/guide-crops/diamond-reserved-lane.png": "Diamond pavement marking for a reserved lane.",
+    "visuals/guide-crops/two-way-left-turn-lane.png": "Two-way left-turn lane pavement marking.",
+    "visuals/guide-crops/bicycle-lane.png": "Bicycle lane pavement markings.",
+    "visuals/guide-crops/painted-island.png": "Painted island pavement marking.",
+    "visuals/guide-crops/railway-x-marking.png": "White X roadway marking approaching a railway crossing.",
+    "visuals/guide-crops/crosswalk-lines.png": "Roadway marking showing a pedestrian crosswalk.",
+    "visuals/guide-crops/stop-line.png": "Roadway marking showing where vehicles stop."
+  },
+  "assets": {
+    "visuals/guide-crops/solid-red-light.png": {
+      "source_page": 24,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-024-solid-red-horizontal-signal",
+      "crop_box": [29, 503, 114, 55],
+      "sha256": "cc32e132fd724daf5799a962060e6f9cdca74fd240a83fa13a6b3570b58a0d31"
+    },
+    "visuals/guide-crops/solid-yellow-light.png": {
+      "source_page": 24,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-024-solid-yellow-horizontal-signal",
+      "crop_box": [315, 244, 114, 52],
+      "sha256": "d6de67b5e2fe882e2e4f190b561f288e9496fcaf4a459a7de01b5cd00776c3d5"
+    },
+    "visuals/guide-crops/flashing-yellow-light.png": {
+      "source_page": 25,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-025-flashing-yellow-horizontal-signal",
+      "crop_box": [344, 74, 115, 62],
+      "sha256": "a81162cf605a2d68a95cbb4f2a2e2b59fa68b291171a1e75a20cd33312690db5"
+    },
+    "visuals/guide-crops/flashing-red-light.png": {
+      "source_page": 25,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-025-flashing-red-horizontal-signal",
+      "crop_box": [59, 663, 117, 56],
+      "sha256": "ce44350199e215be9eaf16bcc99c46a2069aa24f28a849f7beef4a7ce73652b7"
+    },
+    "visuals/guide-crops/green-arrow-red-light.png": {
+      "source_page": 25,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-025-green-arrow-red-signal",
+      "crop_box": [59, 452, 147, 52],
+      "sha256": "3173b80ff89e8069f93b8de90731714c56c863fb319ca01d0bcae23305353386"
+    },
+    "visuals/guide-crops/flashing-green-light.png": {
+      "source_page": 25,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-025-flashing-green-horizontal-signal",
+      "crop_box": [344, 264, 116, 52],
+      "sha256": "a45726c591858ad86287e597ef85148504d212bb49b4886c60d4401a25676a99"
+    },
+    "visuals/guide-crops/red-lane-x.png": {
+      "source_page": 26,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-026-red-lane-x",
+      "crop_box": [315, 520, 103, 102],
+      "sha256": "17b2180edfd16003a091108863afa1125008d5b25078058c7bffdd76f7c65a16"
+    },
+    "visuals/guide-crops/green-lane-arrow.png": {
+      "source_page": 26,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-026-downward-green-lane-arrow",
+      "crop_box": [315, 793, 103, 103],
+      "sha256": "87e031083206db76f213ff808beea8262f36908933ce30c5aae7eaea89f12ed6"
+    },
+    "visuals/guide-crops/pedestrian-yellow-lights.png": {
+      "source_page": 26,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-026-pedestrian-crossing-sign-with-yellow-lights",
+      "crop_box": [42, 410, 130, 83],
+      "sha256": "c15dd074459839a979dc81ba8d568b5482881f3dbfcf8b8b12d4ba67c35a336d"
+    },
+    "visuals/guide-crops/pedestrian-warning-sign.png": {
+      "source_page": 36,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-036-pedestrian-crossing-warning-diamond",
+      "crop_box": [30, 64, 110, 110],
+      "sha256": "9e973d16b8c517d47d1b663c7264aaba37c176b23a73c3346ac277cd5a38311e"
+    },
+    "visuals/guide-crops/school-zone-sign.png": {
+      "source_page": 27,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-027-fluorescent-school-zone-pentagon",
+      "crop_box": [345, 468, 95, 100],
+      "processing": "annotation-free redraw of the sign silhouette from the PDF crop",
+      "sha256": "bd683298de6f4cda3a2dc68abaea96034f20c10e04e0c6417a700d73df02fbb8"
+    },
+    "visuals/guide-crops/construction-diamond.png": {
+      "source_page": 39,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-039-people-working-construction-warning-diamond",
+      "crop_box": [344, 368, 110, 110],
+      "sha256": "18f84dbe28566ef89c4a36eeceff267e7fd3a81de8302d0b3125ea9e3bc00225"
+    },
+    "visuals/guide-crops/yield-sign.png": {
+      "source_page": 28,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-028-yield-sign",
+      "crop_box": [315, 159, 115, 96],
+      "sha256": "de986545beafc5e3bc350fe91c69ddce2401a6af13f815c0b64182951e8a08c3"
+    },
+    "visuals/guide-crops/do-not-enter-sign.png": {
+      "source_page": 28,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-028-do-not-enter-sign",
+      "crop_box": [315, 520, 98, 95],
+      "sha256": "d9add1904bd636dd039bd170998faee6eb0c9c747c2b18502c6072da7d63de80"
+    },
+    "visuals/guide-crops/speed-limit-signs.png": {
+      "source_page": 29,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-029-maximum-speed-signs-100-80-50",
+      "crop_box": [59, 760, 265, 108],
+      "sha256": "ebad0b79a617a908d899d458a2003c3b5eefff63b2bd3e364660a1bd26035850"
+    },
+    "visuals/guide-crops/reserved-lane-sign.png": {
+      "source_page": 30,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-030-taxi-reserved-lane-sign-with-hours",
+      "crop_box": [315, 689, 100, 128],
+      "sha256": "ca10a6c7c1188bd7c64f57fda36e1b07f22c02ac0f21800f6e07cf3a5c91edf6"
+    },
+    "visuals/guide-crops/prohibitive-signs.png": {
+      "source_page": 31,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-031-no-left-turn-prohibitive-sign",
+      "crop_box": [345, 191, 96, 97],
+      "sha256": "5fafa1b9f812abcad76e23e3e77f146a66575e9aaf79a51924222fe86ee8feee"
+    },
+    "visuals/guide-crops/playground-sign.png": {
+      "source_page": 34,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-034-playground-warning-diamond",
+      "crop_box": [30, 344, 138, 137],
+      "sha256": "3ff3960dc21669bd3b4843cd5cfe15766d3389a5559b0c6aaf70e68be4f59035"
+    },
+    "visuals/guide-crops/slow-vehicle-sign.png": {
+      "source_page": 39,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-039-slow-moving-vehicle-warning-sign",
+      "crop_box": [59, 440, 124, 107],
+      "sha256": "d4e67c922d267da9630c541b4462d385d626b72b09c666be9ab58187bba76161"
+    },
+    "visuals/guide-crops/flag-person-signs.png": {
+      "source_page": 39,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-039-flag-person-construction-warning-diamond",
+      "crop_box": [493, 368, 110, 110],
+      "sha256": "49d44e115b2e8472de47b25ab5112b0d31b975a86eab314eabba51ee03c2d585"
+    },
+    "visuals/guide-crops/solid-yellow-lines.png": {
+      "source_page": 40,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-040-solid-yellow-centre-line-diagram",
+      "crop_box": [315, 129, 270, 64],
+      "sha256": "5ddd728adae059b4847e0cb209b07cae318747a24aa89e0d4dd71f5db1e24ad6"
+    },
+    "visuals/guide-crops/broken-yellow-lines.png": {
+      "source_page": 40,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-040-broken-yellow-centre-line-diagram",
+      "crop_box": [315, 289, 270, 64],
+      "sha256": "d609c9c066444bffea40202c2d8c3858d48b5a9f3678270eac4321767fe37a28"
+    },
+    "visuals/guide-crops/mixed-yellow-lines.png": {
+      "source_page": 40,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-040-solid-and-broken-yellow-line-diagram",
+      "crop_box": [315, 445, 270, 64],
+      "sha256": "89a7dad75bbf996f1c7fb3cc4bf9ce40933af1388ac68c9057e91b8aec347b10"
+    },
+    "visuals/guide-crops/white-same-direction.png": {
+      "source_page": 41,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-041-white-lanes-same-direction-diagram",
+      "crop_box": [60, 137, 270, 66],
+      "sha256": "efb88163ba6f8650fa3351126bfd3ddab3f3c61628fecbb187705a092596f252"
+    },
+    "visuals/guide-crops/solid-white-lines.png": {
+      "source_page": 41,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-041-solid-white-line-diagram",
+      "crop_box": [60, 232, 270, 66],
+      "sha256": "d12cd73a66dc99840f9fdef815270565cffb2800d5caace27e73ed6a62a9d21a"
+    },
+    "visuals/guide-crops/broken-white-lines.png": {
+      "source_page": 41,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-041-broken-white-line-diagram",
+      "crop_box": [60, 352, 270, 66],
+      "sha256": "d6db48690914262f6b8a3cb960a5b638cd0bbfd67e9ef67849a22aef3b6beb09"
+    },
+    "visuals/guide-crops/diamond-reserved-lane.png": {
+      "source_page": 41,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-041-reserved-lane-diamond-pavement-marking",
+      "crop_box": [345, 522, 100, 135],
+      "sha256": "31b404e698267a7d06ac4b83730e1f1c9351f6a0b5b530728417939763cd3f04"
+    },
+    "visuals/guide-crops/two-way-left-turn-lane.png": {
+      "source_page": 41,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-041-two-way-left-turn-lane-diagram",
+      "crop_box": [345, 50, 270, 235],
+      "sha256": "ef277d5da33de12437cf6b98e9ec8462ba4adf47b72d56a5f1bb08cfd1c126ad"
+    },
+    "visuals/guide-crops/bicycle-lane.png": {
+      "source_page": 42,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-042-bicycle-lane-pavement-symbol",
+      "crop_box": [30, 520, 130, 125],
+      "sha256": "4f7d886cad1a2341f170a8726951a21e3cf37156ba5068ecfde329a24c45503d"
+    },
+    "visuals/guide-crops/painted-island.png": {
+      "source_page": 42,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-042-painted-island-marking",
+      "crop_box": [315, 816, 270, 73],
+      "sha256": "cd85997803949f6a6e33780008b15432056c443fadd8890eefb8bea9c8874d17"
+    },
+    "visuals/guide-crops/railway-x-marking.png": {
+      "source_page": 42,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-042-railway-crossing-x-roadway-marking",
+      "crop_box": [315, 432, 195, 222],
+      "sha256": "ed80e8e31e0b513e4088b9f85b5b866191ccff5b436457a304b67970a4cd138e"
+    },
+    "visuals/guide-crops/stop-line.png": {
+      "source_page": 43,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-043-stop-line-roadway-diagram",
+      "crop_box": [100, 400, 35, 55],
+      "processing": "annotation-free line-only redraw over a PDF road crop",
+      "sha256": "535adb2c77fecac351d43151d734ec2918a5846b66680bcbeaeb1489eeda29b7"
+    },
+    "visuals/guide-crops/crosswalk-lines.png": {
+      "source_page": 43,
+      "source_url": "https://open.alberta.ca/dataset/387f4e8a-6c0a-456a-ab31-995aadaf1f2b/resource/5babee5c-040d-4e41-981a-04f22e839aac/download/tec-drivers-guide-2026.pdf",
+      "crop_identity": "pdf-page-043-crosswalk-lines-roadway-diagram",
+      "crop_box": [200, 400, 78, 55],
+      "sha256": "3c33f588db9e233f20ea90608c63cd1cdcf3ce56e4c906e0738ccc5dc0240a61"
+    }
+  }
+}
